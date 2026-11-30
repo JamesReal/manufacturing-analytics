@@ -1,0 +1,4 @@
+shift_id,shift_name,start_time,end_time,supervisor_team
+1,Day,06:00,14:00,M. Alvarez / Team A
+2,Evening,14:00,22:00,J. Okafor / Team B
+3,Night,22:00,06:00,R. Lindqvist / Team C

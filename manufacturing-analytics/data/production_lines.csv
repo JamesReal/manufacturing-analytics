@@ -1,0 +1,4 @@
+line_id,line_name,line_type,unit_type,rated_speed_units_per_min,operating_hours_per_shift
+1,Can Line 1,Can filler,cans,360.0,8.0
+2,Can Line 2,Can filler,cans,220.0,8.0
+3,Keg Line,Keg filler,kegs,0.9,8.0

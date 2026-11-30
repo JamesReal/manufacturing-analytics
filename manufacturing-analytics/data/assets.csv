@@ -1,0 +1,18 @@
+asset_id,asset_name,area,line_id
+1,Centrifuge CF-1,Centrifuge,
+2,Bright Beer Tanks (BBT 1-6),Cellar,
+3,CIP Skid,Utilities,
+4,CO2 & Utilities,Utilities,
+5,Packaging Materials,Warehouse,
+6,Can Line 1 Filler,Packaging,1
+7,Can Line 1 Seamer,Packaging,1
+8,Can Line 1 Depalletizer,Packaging,1
+9,Can Line 1 Sleever,Packaging,1
+10,Can Line 1 Case Packer,Packaging,1
+11,Can Line 2 Filler,Packaging,2
+12,Can Line 2 Seamer,Packaging,2
+13,Can Line 2 Depalletizer,Packaging,2
+14,Can Line 2 Sleever,Packaging,2
+15,Can Line 2 Case Packer,Packaging,2
+16,Keg Line Washer,Packaging,3
+17,Keg Line Filler,Packaging,3

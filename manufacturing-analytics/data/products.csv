@@ -1,0 +1,15 @@
+sku,product_name,category,pack_format,unit_volume_hl
+IPA-355C,Hazy IPA 12oz Can,IPA,355 mL can,0.00355
+IPA-473C,Hazy IPA 16oz Can,IPA,473 mL can,0.00473
+LGR-355C,Lager 12oz Can,Lager,355 mL can,0.00355
+LGR-473C,Lager 16oz Can,Lager,473 mL can,0.00473
+PLS-355C,Pilsner 12oz Can,Lager,355 mL can,0.00355
+STT-355C,Nitro Stout 12oz Can,Stout,355 mL can,0.00355
+WHT-355C,Wheat 12oz Can,Wheat,355 mL can,0.00355
+SOR-473C,Fruited Sour 16oz Can,Sour,473 mL can,0.00473
+SLZ-355C,Hard Seltzer 12oz Can,Seltzer,355 mL can,0.00355
+IPA-50K,Hazy IPA 50L Keg,IPA,50 L keg,0.5
+LGR-50K,Lager 50L Keg,Lager,50 L keg,0.5
+PLS-30K,Pilsner 30L Keg,Lager,30 L keg,0.3
+STT-30K,Stout 30L Keg,Stout,30 L keg,0.3
+WHT-50K,Wheat 50L Keg,Wheat,50 L keg,0.5

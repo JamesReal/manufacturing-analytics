@@ -1,0 +1,27 @@
+// Import the 6 SQL views (vw_run_facts, vw_downtime_facts, vw_order_performance, vw_kpi_daily, vw_downtime_pareto, vw_line_shift_oee) + a DimDate table.
+// Relationships: DimDate[Date] -> vw_run_facts[run_date] (1:*), vw_run_facts[run_id] -> vw_downtime_facts[run_id] (1:*), vw_run_facts[order_id] -> vw_order_performance[order_id] (*:1)
+Total hL        = SUM(vw_run_facts[total_hl])
+Good hL         = SUM(vw_run_facts[good_hl])
+Planned hL      = SUM(vw_run_facts[planned_hl])
+Attainment      = DIVIDE([Total hL],[Planned hL])
+PPT Min         = SUM(vw_run_facts[ppt_min])
+Run Min         = SUM(vw_run_facts[run_min])
+Ideal hL        = SUMX(vw_run_facts, vw_run_facts[run_min]*vw_run_facts[ideal_hl_per_min])
+Availability    = DIVIDE([Run Min],[PPT Min])
+Performance     = MIN(1, DIVIDE([Total hL],[Ideal hL]))
+Quality         = DIVIDE([Good hL],[Total hL])
+OEE             = [Availability]*[Performance]*[Quality]
+OEE Target      = 0.75
+OEE vs Target   = [OEE]-[OEE Target]
+OEE Prior 30d   = CALCULATE([OEE], DATEADD(DimDate[Date],-30,DAY))
+OEE Rolling 7d  = CALCULATE([OEE], DATESINPERIOD(DimDate[Date],MAX(DimDate[Date]),-7,DAY))
+Scrap Rate      = DIVIDE(SUM(vw_run_facts[reject_hl]),[Total hL])
+Downtime Hours  = DIVIDE(SUM(vw_downtime_facts[duration_min]),60)
+Unplanned Hours = DIVIDE(CALCULATE(SUM(vw_downtime_facts[duration_min]),vw_downtime_facts[category]<>"Planned"),60)
+Breakdowns      = CALCULATE(COUNTROWS(vw_downtime_facts),vw_downtime_facts[category]="Breakdown")
+MTBF Hours      = DIVIDE([Run Min]/60,[Breakdowns])
+MTTR Min        = DIVIDE(CALCULATE(SUM(vw_downtime_facts[duration_min]),vw_downtime_facts[category]="Breakdown"),[Breakdowns])
+OTIF %          = DIVIDE(CALCULATE(COUNTROWS(vw_order_performance),vw_order_performance[schedule_status]="Complete on time"),COUNTROWS(vw_order_performance))
+Orders Overdue  = CALCULATE(COUNTROWS(vw_order_performance),vw_order_performance[schedule_status]="Open overdue")
+Cumulative Pareto % = VAR h=[Downtime Hours] RETURN DIVIDE(CALCULATE([Downtime Hours],FILTER(ALLSELECTED(vw_downtime_facts[reason]),[Downtime Hours]>=h)),CALCULATE([Downtime Hours],ALLSELECTED(vw_downtime_facts[reason])))
+KPI Colour      = SWITCH(TRUE(),[OEE]>=0.75,"#2E7D32",[OEE]>=0.675,"#D99100","#C62828")   // conditional-format via "Field value"

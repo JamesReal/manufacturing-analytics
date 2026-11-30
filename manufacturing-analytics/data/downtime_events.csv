@@ -1,0 +1,968 @@
+event_id,run_id,asset_id,reason,category,start_ts,end_ts,duration_min
+1,1,7,Seamer jam,Breakdown,2026-08-21 06:39:00,2026-08-21 07:37:00,58
+2,1,2,BBT not ready / QA hold,Upstream,2026-08-21 08:00:00,2026-08-21 09:05:00,65
+3,1,7,Seamer jam,Breakdown,2026-08-21 09:18:00,2026-08-21 09:44:00,26
+4,1,10,Minor stops (aggregated),Minor stop,2026-08-21 10:08:00,2026-08-21 10:15:00,7
+5,2,6,Product changeover,Changeover,2026-08-21 14:38:00,2026-08-21 15:24:00,46
+6,3,6,Filler valve fault,Breakdown,2026-08-21 22:02:00,2026-08-21 22:29:00,27
+7,3,1,Centrifuge throughput limit,Upstream,2026-08-21 23:28:00,2026-08-22 00:10:00,42
+8,3,10,Minor stops (aggregated),Minor stop,2026-08-22 00:55:00,2026-08-22 01:11:00,16
+9,4,10,Minor stops (aggregated),Minor stop,2026-08-22 15:07:00,2026-08-22 15:19:00,12
+10,4,6,Product changeover,Changeover,2026-08-22 16:31:00,2026-08-22 17:19:00,48
+11,5,10,Minor stops (aggregated),Minor stop,2026-08-22 22:48:00,2026-08-22 22:59:00,11
+12,6,6,Product changeover,Changeover,2026-08-24 00:02:00,2026-08-24 00:45:00,43
+13,7,8,Depalletizer fault,Breakdown,2026-08-24 08:36:00,2026-08-24 09:14:00,38
+14,8,6,Product changeover,Changeover,2026-08-24 14:00:00,2026-08-24 14:46:00,46
+15,8,10,Minor stops (aggregated),Minor stop,2026-08-24 16:48:00,2026-08-24 16:58:00,10
+16,9,6,Product changeover,Changeover,2026-08-24 23:29:00,2026-08-25 00:15:00,46
+17,9,1,Centrifuge throughput limit,Upstream,2026-08-25 00:54:00,2026-08-25 01:19:00,25
+18,10,8,Depalletizer fault,Breakdown,2026-08-25 14:56:00,2026-08-25 15:51:00,55
+19,10,6,Product changeover,Changeover,2026-08-25 16:14:00,2026-08-25 16:54:00,40
+20,10,10,Minor stops (aggregated),Minor stop,2026-08-25 18:11:00,2026-08-25 18:18:00,7
+21,11,2,BBT not ready / QA hold,Upstream,2026-08-26 07:28:00,2026-08-26 08:52:00,84
+22,11,6,Filler valve fault,Breakdown,2026-08-26 09:27:00,2026-08-26 09:44:00,17
+23,12,6,Product changeover,Changeover,2026-08-26 14:56:00,2026-08-26 15:29:00,33
+24,12,6,Filler valve fault,Breakdown,2026-08-26 15:53:00,2026-08-26 16:11:00,18
+25,13,10,Minor stops (aggregated),Minor stop,2026-08-26 22:26:00,2026-08-26 22:45:00,19
+26,13,7,Seamer jam,Breakdown,2026-08-26 23:06:00,2026-08-26 23:36:00,30
+27,15,6,Product changeover,Changeover,2026-08-27 22:44:00,2026-08-27 23:26:00,42
+28,15,3,Scheduled CIP,Planned,2026-08-28 01:08:00,2026-08-28 02:16:00,68
+29,17,6,Product changeover,Changeover,2026-08-29 06:55:00,2026-08-29 07:42:00,47
+30,17,10,Minor stops (aggregated),Minor stop,2026-08-29 09:13:00,2026-08-29 09:22:00,9
+31,18,10,Minor stops (aggregated),Minor stop,2026-09-01 00:44:00,2026-09-01 01:00:00,16
+32,19,10,Minor stops (aggregated),Minor stop,2026-09-01 06:34:00,2026-09-01 06:39:00,5
+33,20,8,Depalletizer fault,Breakdown,2026-09-01 14:04:00,2026-09-01 14:30:00,26
+34,20,10,Minor stops (aggregated),Minor stop,2026-09-01 15:08:00,2026-09-01 15:23:00,15
+35,20,6,Filler valve fault,Breakdown,2026-09-01 15:32:00,2026-09-01 16:20:00,48
+36,20,6,Product changeover,Changeover,2026-09-01 16:41:00,2026-09-01 18:11:00,90
+37,21,5,Can/lid shortage,Material,2026-09-01 23:55:00,2026-09-02 00:24:00,29
+38,22,10,Minor stops (aggregated),Minor stop,2026-09-02 08:54:00,2026-09-02 09:13:00,19
+39,23,1,Centrifuge fault,Breakdown,2026-09-02 15:49:00,2026-09-02 17:03:00,74
+40,23,2,BBT not ready / QA hold,Upstream,2026-09-02 17:09:00,2026-09-02 18:02:00,53
+41,24,10,Minor stops (aggregated),Minor stop,2026-09-03 06:43:00,2026-09-03 06:49:00,6
+42,24,6,Product changeover,Changeover,2026-09-03 08:49:00,2026-09-03 09:35:00,46
+43,25,6,Product changeover,Changeover,2026-09-03 15:06:00,2026-09-03 15:38:00,32
+44,25,10,Minor stops (aggregated),Minor stop,2026-09-03 18:03:00,2026-09-03 18:13:00,10
+45,26,10,Minor stops (aggregated),Minor stop,2026-09-03 23:54:00,2026-09-04 00:05:00,11
+46,27,10,Minor stops (aggregated),Minor stop,2026-09-04 06:59:00,2026-09-04 07:05:00,6
+47,27,6,Product changeover,Changeover,2026-09-04 07:14:00,2026-09-04 08:03:00,49
+48,28,7,Seamer jam,Breakdown,2026-09-04 23:18:00,2026-09-05 00:18:00,60
+49,28,10,Minor stops (aggregated),Minor stop,2026-09-05 00:32:00,2026-09-05 00:37:00,5
+50,29,7,Seamer jam,Breakdown,2026-09-06 06:28:00,2026-09-06 06:52:00,24
+51,29,6,Filler valve fault,Breakdown,2026-09-06 07:54:00,2026-09-06 08:47:00,53
+52,29,1,Centrifuge throughput limit,Upstream,2026-09-06 09:40:00,2026-09-06 10:14:00,34
+53,30,8,Depalletizer fault,Breakdown,2026-09-07 06:48:00,2026-09-07 07:20:00,32
+54,30,4,CO2 shortage,Upstream,2026-09-07 08:05:00,2026-09-07 08:31:00,26
+55,30,6,Product changeover,Changeover,2026-09-07 09:10:00,2026-09-07 09:59:00,49
+56,31,6,Product changeover,Changeover,2026-09-07 14:35:00,2026-09-07 15:51:00,76
+57,31,3,Scheduled CIP,Planned,2026-09-07 16:29:00,2026-09-07 17:21:00,52
+58,32,3,Scheduled CIP,Planned,2026-09-07 22:50:00,2026-09-07 23:58:00,68
+59,32,10,Minor stops (aggregated),Minor stop,2026-09-08 00:48:00,2026-09-08 00:57:00,9
+60,32,1,Centrifuge throughput limit,Upstream,2026-09-08 01:35:00,2026-09-08 02:10:00,35
+61,32,2,BBT not ready / QA hold,Upstream,2026-09-08 02:15:00,2026-09-08 03:41:00,86
+62,33,10,Minor stops (aggregated),Minor stop,2026-09-08 08:17:00,2026-09-08 08:31:00,14
+63,33,1,Centrifuge throughput limit,Upstream,2026-09-08 09:02:00,2026-09-08 09:37:00,35
+64,34,10,Minor stops (aggregated),Minor stop,2026-09-09 14:12:00,2026-09-09 14:21:00,9
+65,34,6,Product changeover,Changeover,2026-09-09 15:09:00,2026-09-09 15:59:00,50
+66,36,6,Product changeover,Changeover,2026-09-10 23:46:00,2026-09-11 00:29:00,43
+67,37,1,Centrifuge throughput limit,Upstream,2026-09-11 06:18:00,2026-09-11 06:40:00,22
+68,37,7,Seamer jam,Breakdown,2026-09-11 07:24:00,2026-09-11 07:55:00,31
+69,37,10,Minor stops (aggregated),Minor stop,2026-09-11 08:31:00,2026-09-11 08:50:00,19
+70,39,6,Product changeover,Changeover,2026-09-11 23:47:00,2026-09-12 00:24:00,37
+71,39,10,Minor stops (aggregated),Minor stop,2026-09-12 01:42:00,2026-09-12 02:00:00,18
+72,40,10,Minor stops (aggregated),Minor stop,2026-09-13 06:21:00,2026-09-13 06:36:00,15
+73,41,6,Planned PM,Planned,2026-09-13 17:04:00,2026-09-13 18:08:00,64
+74,42,6,Product changeover,Changeover,2026-09-14 06:12:00,2026-09-14 06:54:00,42
+75,43,10,Minor stops (aggregated),Minor stop,2026-09-14 14:12:00,2026-09-14 14:26:00,14
+76,44,1,Centrifuge throughput limit,Upstream,2026-09-14 22:26:00,2026-09-14 22:46:00,20
+77,44,6,Product changeover,Changeover,2026-09-14 23:32:00,2026-09-15 00:14:00,42
+78,44,10,Minor stops (aggregated),Minor stop,2026-09-15 01:33:00,2026-09-15 01:47:00,14
+79,45,10,Minor stops (aggregated),Minor stop,2026-09-15 15:43:00,2026-09-15 15:49:00,6
+80,45,8,Depalletizer fault,Breakdown,2026-09-15 16:36:00,2026-09-15 17:31:00,55
+81,46,10,Minor stops (aggregated),Minor stop,2026-09-16 07:22:00,2026-09-16 07:42:00,20
+82,46,6,Product changeover,Changeover,2026-09-16 07:46:00,2026-09-16 08:26:00,40
+83,46,3,Scheduled CIP,Planned,2026-09-16 08:41:00,2026-09-16 09:47:00,66
+84,48,6,Planned PM,Planned,2026-09-16 22:44:00,2026-09-16 23:46:00,62
+85,48,6,Product changeover,Changeover,2026-09-17 00:04:00,2026-09-17 00:43:00,39
+86,48,10,Minor stops (aggregated),Minor stop,2026-09-17 02:12:00,2026-09-17 02:19:00,7
+87,49,10,Minor stops (aggregated),Minor stop,2026-09-17 17:37:00,2026-09-17 17:43:00,6
+88,50,6,Filler valve fault,Breakdown,2026-09-18 14:07:00,2026-09-18 14:35:00,28
+89,51,10,Minor stops (aggregated),Minor stop,2026-09-18 22:29:00,2026-09-18 22:48:00,19
+90,51,6,Planned PM,Planned,2026-09-18 23:51:00,2026-09-19 01:03:00,72
+91,51,7,Seamer jam,Breakdown,2026-09-19 01:24:00,2026-09-19 02:01:00,37
+92,53,6,Product changeover,Changeover,2026-09-21 07:03:00,2026-09-21 07:47:00,44
+93,55,6,Filler valve fault,Breakdown,2026-09-21 23:26:00,2026-09-22 00:19:00,53
+94,55,6,Filler valve fault,Breakdown,2026-09-22 00:42:00,2026-09-22 01:30:00,48
+95,56,10,Minor stops (aggregated),Minor stop,2026-09-22 14:12:00,2026-09-22 14:28:00,16
+96,56,1,Centrifuge throughput limit,Upstream,2026-09-22 15:41:00,2026-09-22 16:26:00,45
+97,56,6,Product changeover,Changeover,2026-09-22 17:24:00,2026-09-22 18:39:00,75
+98,57,10,Minor stops (aggregated),Minor stop,2026-09-22 22:19:00,2026-09-22 22:25:00,6
+99,58,2,BBT not ready / QA hold,Upstream,2026-09-23 06:45:00,2026-09-23 08:03:00,78
+100,58,1,Centrifuge throughput limit,Upstream,2026-09-23 09:28:00,2026-09-23 10:16:00,48
+101,59,10,Minor stops (aggregated),Minor stop,2026-09-23 15:17:00,2026-09-23 15:35:00,18
+102,59,6,Product changeover,Changeover,2026-09-23 17:13:00,2026-09-23 17:57:00,44
+103,60,10,Minor stops (aggregated),Minor stop,2026-09-24 00:20:00,2026-09-24 00:33:00,13
+104,60,6,Filler valve fault,Breakdown,2026-09-24 01:49:00,2026-09-24 02:31:00,42
+105,61,10,Minor stops (aggregated),Minor stop,2026-09-25 00:58:00,2026-09-25 01:08:00,10
+106,62,1,Centrifuge throughput limit,Upstream,2026-09-25 06:36:00,2026-09-25 07:18:00,42
+107,62,6,Product changeover,Changeover,2026-09-25 08:13:00,2026-09-25 08:57:00,44
+108,62,10,Minor stops (aggregated),Minor stop,2026-09-25 09:40:00,2026-09-25 09:52:00,12
+109,63,1,Centrifuge throughput limit,Upstream,2026-09-25 15:04:00,2026-09-25 15:46:00,42
+110,63,6,Product changeover,Changeover,2026-09-25 16:55:00,2026-09-25 17:41:00,46
+111,63,5,Can/lid shortage,Material,2026-09-25 18:29:00,2026-09-25 18:53:00,24
+112,63,10,Minor stops (aggregated),Minor stop,2026-09-25 19:11:00,2026-09-25 19:19:00,8
+113,64,10,Minor stops (aggregated),Minor stop,2026-09-26 14:13:00,2026-09-26 14:28:00,15
+114,65,10,Minor stops (aggregated),Minor stop,2026-09-28 06:02:00,2026-09-28 06:20:00,18
+115,65,2,BBT not ready / QA hold,Upstream,2026-09-28 06:55:00,2026-09-28 08:06:00,71
+116,65,1,Centrifuge throughput limit,Upstream,2026-09-28 09:38:00,2026-09-28 09:58:00,20
+117,66,6,Product changeover,Changeover,2026-09-28 15:00:00,2026-09-28 15:39:00,39
+118,66,6,Filler valve fault,Breakdown,2026-09-28 16:00:00,2026-09-28 16:44:00,44
+119,66,10,Minor stops (aggregated),Minor stop,2026-09-28 17:02:00,2026-09-28 17:08:00,6
+120,66,1,Centrifuge throughput limit,Upstream,2026-09-28 17:22:00,2026-09-28 17:51:00,29
+121,67,10,Minor stops (aggregated),Minor stop,2026-09-29 01:33:00,2026-09-29 01:40:00,7
+122,68,10,Minor stops (aggregated),Minor stop,2026-09-29 08:26:00,2026-09-29 08:44:00,18
+123,69,2,BBT not ready / QA hold,Upstream,2026-09-29 14:12:00,2026-09-29 15:06:00,54
+124,69,6,Product changeover,Changeover,2026-09-29 15:19:00,2026-09-29 15:55:00,36
+125,69,3,Scheduled CIP,Planned,2026-09-29 16:07:00,2026-09-29 17:07:00,60
+126,69,7,Seamer jam,Breakdown,2026-09-29 17:12:00,2026-09-29 17:51:00,39
+127,70,1,Centrifuge throughput limit,Upstream,2026-09-29 23:15:00,2026-09-29 23:44:00,29
+128,70,2,BBT not ready / QA hold,Upstream,2026-09-30 00:56:00,2026-09-30 01:43:00,47
+129,70,10,Minor stops (aggregated),Minor stop,2026-09-30 02:10:00,2026-09-30 02:28:00,18
+130,71,3,Scheduled CIP,Planned,2026-09-30 07:25:00,2026-09-30 08:16:00,51
+131,71,10,Minor stops (aggregated),Minor stop,2026-09-30 09:20:00,2026-09-30 09:30:00,10
+132,71,6,Product changeover,Changeover,2026-09-30 10:20:00,2026-09-30 10:58:00,38
+133,72,1,Centrifuge throughput limit,Upstream,2026-10-01 07:00:00,2026-10-01 07:24:00,24
+134,72,8,Depalletizer fault,Breakdown,2026-10-01 08:05:00,2026-10-01 08:52:00,47
+135,72,10,Minor stops (aggregated),Minor stop,2026-10-01 09:39:00,2026-10-01 09:53:00,14
+136,73,10,Minor stops (aggregated),Minor stop,2026-10-01 14:42:00,2026-10-01 14:49:00,7
+137,73,6,Product changeover,Changeover,2026-10-01 15:17:00,2026-10-01 15:49:00,32
+138,73,2,BBT not ready / QA hold,Upstream,2026-10-01 17:23:00,2026-10-01 17:58:00,35
+139,74,6,Planned PM,Planned,2026-10-02 00:51:00,2026-10-02 02:25:00,94
+140,75,6,Product changeover,Changeover,2026-10-02 07:13:00,2026-10-02 07:51:00,38
+141,77,6,Product changeover,Changeover,2026-10-02 23:06:00,2026-10-03 00:38:00,92
+142,77,9,Sleever fault,Breakdown,2026-10-03 00:47:00,2026-10-03 01:23:00,36
+143,77,10,Minor stops (aggregated),Minor stop,2026-10-03 01:38:00,2026-10-03 01:43:00,5
+144,78,1,Centrifuge throughput limit,Upstream,2026-10-03 14:12:00,2026-10-03 15:01:00,49
+145,78,10,Minor stops (aggregated),Minor stop,2026-10-03 15:25:00,2026-10-03 15:42:00,17
+146,78,3,Scheduled CIP,Planned,2026-10-03 16:15:00,2026-10-03 17:27:00,72
+147,79,2,BBT not ready / QA hold,Upstream,2026-10-05 06:50:00,2026-10-05 07:58:00,68
+148,79,6,Product changeover,Changeover,2026-10-05 09:58:00,2026-10-05 10:46:00,48
+149,80,7,Seamer jam,Breakdown,2026-10-05 14:51:00,2026-10-05 15:49:00,58
+150,80,10,Minor stops (aggregated),Minor stop,2026-10-05 17:58:00,2026-10-05 18:04:00,6
+151,81,2,BBT not ready / QA hold,Upstream,2026-10-06 06:07:00,2026-10-06 06:43:00,36
+152,81,6,Planned PM,Planned,2026-10-06 06:46:00,2026-10-06 08:38:00,112
+153,81,10,Minor stops (aggregated),Minor stop,2026-10-06 09:16:00,2026-10-06 09:23:00,7
+154,81,5,Can/lid shortage,Material,2026-10-06 10:21:00,2026-10-06 10:43:00,22
+155,82,6,Product changeover,Changeover,2026-10-06 14:07:00,2026-10-06 14:52:00,45
+156,83,6,Filler valve fault,Breakdown,2026-10-06 22:53:00,2026-10-06 23:33:00,40
+157,83,6,Product changeover,Changeover,2026-10-07 00:16:00,2026-10-07 00:51:00,35
+158,83,10,Minor stops (aggregated),Minor stop,2026-10-07 02:16:00,2026-10-07 02:36:00,20
+159,84,10,Minor stops (aggregated),Minor stop,2026-10-07 16:26:00,2026-10-07 16:37:00,11
+160,85,10,Minor stops (aggregated),Minor stop,2026-10-07 23:17:00,2026-10-07 23:25:00,8
+161,86,10,Minor stops (aggregated),Minor stop,2026-10-08 06:57:00,2026-10-08 07:09:00,12
+162,86,6,Planned PM,Planned,2026-10-08 07:10:00,2026-10-08 08:25:00,75
+163,86,6,Product changeover,Changeover,2026-10-08 09:51:00,2026-10-08 10:39:00,48
+164,87,10,Minor stops (aggregated),Minor stop,2026-10-08 17:31:00,2026-10-08 17:51:00,20
+165,88,10,Minor stops (aggregated),Minor stop,2026-10-09 00:42:00,2026-10-09 01:02:00,20
+166,89,6,Product changeover,Changeover,2026-10-09 15:59:00,2026-10-09 16:44:00,45
+167,89,10,Minor stops (aggregated),Minor stop,2026-10-09 18:34:00,2026-10-09 18:40:00,6
+168,90,6,Filler valve fault,Breakdown,2026-10-10 14:32:00,2026-10-10 15:15:00,43
+169,90,1,Centrifuge throughput limit,Upstream,2026-10-10 16:18:00,2026-10-10 16:45:00,27
+170,90,6,Filler valve fault,Breakdown,2026-10-10 16:53:00,2026-10-10 17:26:00,33
+171,90,10,Minor stops (aggregated),Minor stop,2026-10-10 17:57:00,2026-10-10 18:02:00,5
+172,91,9,Sleever fault,Breakdown,2026-10-11 07:39:00,2026-10-11 08:12:00,33
+173,91,3,Scheduled CIP,Planned,2026-10-11 09:00:00,2026-10-11 09:54:00,54
+174,92,10,Minor stops (aggregated),Minor stop,2026-10-12 01:39:00,2026-10-12 01:47:00,8
+175,93,5,Can/lid shortage,Material,2026-10-12 07:28:00,2026-10-12 08:05:00,37
+176,93,1,Centrifuge throughput limit,Upstream,2026-10-12 08:27:00,2026-10-12 09:13:00,46
+177,93,10,Minor stops (aggregated),Minor stop,2026-10-12 09:42:00,2026-10-12 09:47:00,5
+178,94,6,Product changeover,Changeover,2026-10-12 15:45:00,2026-10-12 16:21:00,36
+179,94,10,Minor stops (aggregated),Minor stop,2026-10-12 16:27:00,2026-10-12 16:44:00,17
+180,95,6,Filler valve fault,Breakdown,2026-10-13 07:25:00,2026-10-13 07:47:00,22
+181,95,10,Minor stops (aggregated),Minor stop,2026-10-13 09:14:00,2026-10-13 09:30:00,16
+182,95,1,Centrifuge throughput limit,Upstream,2026-10-13 10:43:00,2026-10-13 11:12:00,29
+183,96,6,Product changeover,Changeover,2026-10-13 15:27:00,2026-10-13 15:58:00,31
+184,96,10,Minor stops (aggregated),Minor stop,2026-10-13 18:06:00,2026-10-13 18:25:00,19
+185,97,6,Product changeover,Changeover,2026-10-14 00:04:00,2026-10-14 00:37:00,33
+186,98,1,Centrifuge throughput limit,Upstream,2026-10-14 09:34:00,2026-10-14 10:07:00,33
+187,99,6,Product changeover,Changeover,2026-10-14 22:27:00,2026-10-14 23:16:00,49
+188,99,10,Minor stops (aggregated),Minor stop,2026-10-15 01:21:00,2026-10-15 01:37:00,16
+189,100,8,Depalletizer fault,Breakdown,2026-10-15 14:26:00,2026-10-15 14:42:00,16
+190,101,1,Centrifuge throughput limit,Upstream,2026-10-16 00:07:00,2026-10-16 00:51:00,44
+191,101,10,Minor stops (aggregated),Minor stop,2026-10-16 01:31:00,2026-10-16 01:39:00,8
+192,102,10,Minor stops (aggregated),Minor stop,2026-10-16 06:36:00,2026-10-16 06:52:00,16
+193,102,8,Depalletizer fault,Breakdown,2026-10-16 07:35:00,2026-10-16 08:28:00,53
+194,102,6,Product changeover,Changeover,2026-10-16 08:50:00,2026-10-16 09:30:00,40
+195,102,1,Centrifuge throughput limit,Upstream,2026-10-16 10:06:00,2026-10-16 10:47:00,41
+196,102,5,Can/lid shortage,Material,2026-10-16 10:59:00,2026-10-16 11:43:00,44
+197,103,10,Minor stops (aggregated),Minor stop,2026-10-16 14:48:00,2026-10-16 14:58:00,10
+198,103,8,Depalletizer fault,Breakdown,2026-10-16 15:54:00,2026-10-16 16:36:00,42
+199,104,10,Minor stops (aggregated),Minor stop,2026-10-17 01:01:00,2026-10-17 01:16:00,15
+200,105,10,Minor stops (aggregated),Minor stop,2026-10-17 08:01:00,2026-10-17 08:21:00,20
+201,105,6,Product changeover,Changeover,2026-10-17 08:44:00,2026-10-17 09:30:00,46
+202,106,6,Product changeover,Changeover,2026-10-17 16:05:00,2026-10-17 16:47:00,42
+203,106,10,Minor stops (aggregated),Minor stop,2026-10-17 16:58:00,2026-10-17 17:09:00,11
+204,107,6,Product changeover,Changeover,2026-10-17 23:53:00,2026-10-18 00:25:00,32
+205,107,3,Scheduled CIP,Planned,2026-10-18 00:28:00,2026-10-18 01:21:00,53
+206,108,10,Minor stops (aggregated),Minor stop,2026-10-19 00:30:00,2026-10-19 00:48:00,18
+207,109,7,Seamer jam,Breakdown,2026-10-19 06:12:00,2026-10-19 07:11:00,59
+208,109,10,Minor stops (aggregated),Minor stop,2026-10-19 08:00:00,2026-10-19 08:19:00,19
+209,109,6,Filler valve fault,Breakdown,2026-10-19 08:46:00,2026-10-19 09:31:00,45
+210,109,6,Planned PM,Planned,2026-10-19 10:11:00,2026-10-19 11:46:00,95
+211,110,10,Minor stops (aggregated),Minor stop,2026-10-19 14:51:00,2026-10-19 14:58:00,7
+212,110,6,Filler valve fault,Breakdown,2026-10-19 15:55:00,2026-10-19 16:25:00,30
+213,110,6,Product changeover,Changeover,2026-10-19 17:15:00,2026-10-19 18:40:00,85
+214,111,6,Filler valve fault,Breakdown,2026-10-20 08:04:00,2026-10-20 09:01:00,57
+215,112,10,Minor stops (aggregated),Minor stop,2026-10-20 23:22:00,2026-10-20 23:35:00,13
+216,112,6,Product changeover,Changeover,2026-10-20 23:42:00,2026-10-21 00:29:00,47
+217,113,8,Depalletizer fault,Breakdown,2026-10-21 07:20:00,2026-10-21 08:10:00,50
+218,114,6,Product changeover,Changeover,2026-10-21 22:33:00,2026-10-21 23:16:00,43
+219,114,10,Minor stops (aggregated),Minor stop,2026-10-22 00:20:00,2026-10-22 00:29:00,9
+220,115,1,Centrifuge throughput limit,Upstream,2026-10-22 09:08:00,2026-10-22 09:51:00,43
+221,116,6,Product changeover,Changeover,2026-10-22 14:57:00,2026-10-22 15:29:00,32
+222,117,1,Centrifuge throughput limit,Upstream,2026-10-22 23:14:00,2026-10-23 00:00:00,46
+223,117,6,Product changeover,Changeover,2026-10-23 00:06:00,2026-10-23 01:31:00,85
+224,118,10,Minor stops (aggregated),Minor stop,2026-10-23 07:58:00,2026-10-23 08:14:00,16
+225,119,9,Sleever fault,Breakdown,2026-10-23 15:07:00,2026-10-23 15:36:00,29
+226,119,1,Centrifuge throughput limit,Upstream,2026-10-23 16:21:00,2026-10-23 16:56:00,35
+227,119,6,Product changeover,Changeover,2026-10-23 17:59:00,2026-10-23 18:30:00,31
+228,120,10,Minor stops (aggregated),Minor stop,2026-10-26 06:01:00,2026-10-26 06:12:00,11
+229,120,6,Product changeover,Changeover,2026-10-26 07:13:00,2026-10-26 07:54:00,41
+230,121,10,Minor stops (aggregated),Minor stop,2026-10-27 06:45:00,2026-10-27 07:05:00,20
+231,121,2,BBT not ready / QA hold,Upstream,2026-10-27 07:13:00,2026-10-27 08:28:00,75
+232,121,8,Depalletizer fault,Breakdown,2026-10-27 09:18:00,2026-10-27 09:48:00,30
+233,123,6,Product changeover,Changeover,2026-10-27 23:10:00,2026-10-27 23:46:00,36
+234,124,10,Minor stops (aggregated),Minor stop,2026-10-28 14:25:00,2026-10-28 14:38:00,13
+235,124,6,Product changeover,Changeover,2026-10-28 14:54:00,2026-10-28 15:36:00,42
+236,124,6,Filler valve fault,Breakdown,2026-10-28 16:30:00,2026-10-28 17:12:00,42
+237,126,1,Centrifuge throughput limit,Upstream,2026-10-29 06:11:00,2026-10-29 06:38:00,27
+238,126,6,Product changeover,Changeover,2026-10-29 07:06:00,2026-10-29 07:55:00,49
+239,126,7,Seamer jam,Breakdown,2026-10-29 08:04:00,2026-10-29 08:25:00,21
+240,126,10,Minor stops (aggregated),Minor stop,2026-10-29 09:38:00,2026-10-29 09:48:00,10
+241,127,8,Depalletizer fault,Breakdown,2026-10-29 16:13:00,2026-10-29 16:47:00,34
+242,127,10,Minor stops (aggregated),Minor stop,2026-10-29 17:54:00,2026-10-29 18:14:00,20
+243,128,10,Minor stops (aggregated),Minor stop,2026-10-29 22:58:00,2026-10-29 23:08:00,10
+244,128,3,Scheduled CIP,Planned,2026-10-30 00:38:00,2026-10-30 01:36:00,58
+245,128,1,Centrifuge throughput limit,Upstream,2026-10-30 02:47:00,2026-10-30 03:23:00,36
+246,129,10,Minor stops (aggregated),Minor stop,2026-10-30 06:03:00,2026-10-30 06:17:00,14
+247,129,6,Product changeover,Changeover,2026-10-30 06:59:00,2026-10-30 07:45:00,46
+248,130,6,Filler valve fault,Breakdown,2026-10-30 22:34:00,2026-10-30 22:59:00,25
+249,131,7,Seamer jam,Breakdown,2026-10-31 06:41:00,2026-10-31 07:25:00,44
+250,131,10,Minor stops (aggregated),Minor stop,2026-10-31 08:25:00,2026-10-31 08:42:00,17
+251,131,1,Centrifuge throughput limit,Upstream,2026-10-31 09:15:00,2026-10-31 09:49:00,34
+252,131,6,Product changeover,Changeover,2026-10-31 10:22:00,2026-10-31 11:40:00,78
+253,132,6,Filler valve fault,Breakdown,2026-11-01 06:12:00,2026-11-01 06:39:00,27
+254,132,2,BBT not ready / QA hold,Upstream,2026-11-01 07:23:00,2026-11-01 08:29:00,66
+255,133,10,Minor stops (aggregated),Minor stop,2026-11-01 15:22:00,2026-11-01 15:41:00,19
+256,133,6,Product changeover,Changeover,2026-11-01 16:42:00,2026-11-01 17:28:00,46
+257,133,7,Seamer jam,Breakdown,2026-11-01 18:06:00,2026-11-01 18:25:00,19
+258,134,4,CO2 shortage,Upstream,2026-11-02 06:58:00,2026-11-02 07:37:00,39
+259,134,6,Product changeover,Changeover,2026-11-02 07:59:00,2026-11-02 08:36:00,37
+260,135,3,Scheduled CIP,Planned,2026-11-02 23:27:00,2026-11-03 00:31:00,64
+261,135,5,Can/lid shortage,Material,2026-11-03 00:52:00,2026-11-03 01:26:00,34
+262,136,2,BBT not ready / QA hold,Upstream,2026-11-03 14:25:00,2026-11-03 15:27:00,62
+263,136,1,Centrifuge throughput limit,Upstream,2026-11-03 17:17:00,2026-11-03 18:03:00,46
+264,137,2,BBT not ready / QA hold,Upstream,2026-11-04 00:16:00,2026-11-04 01:14:00,58
+265,137,10,Minor stops (aggregated),Minor stop,2026-11-04 01:43:00,2026-11-04 01:54:00,11
+266,138,10,Minor stops (aggregated),Minor stop,2026-11-04 17:34:00,2026-11-04 17:48:00,14
+267,139,5,Can/lid shortage,Material,2026-11-04 22:28:00,2026-11-04 23:08:00,40
+268,139,6,Product changeover,Changeover,2026-11-04 23:52:00,2026-11-05 00:29:00,37
+269,139,10,Minor stops (aggregated),Minor stop,2026-11-05 01:19:00,2026-11-05 01:28:00,9
+270,139,6,Filler valve fault,Breakdown,2026-11-05 02:07:00,2026-11-05 02:54:00,47
+271,140,6,Product changeover,Changeover,2026-11-05 06:19:00,2026-11-05 06:58:00,39
+272,141,10,Minor stops (aggregated),Minor stop,2026-11-05 15:57:00,2026-11-05 16:13:00,16
+273,141,2,BBT not ready / QA hold,Upstream,2026-11-05 16:21:00,2026-11-05 17:41:00,80
+274,142,7,Seamer jam,Breakdown,2026-11-05 22:12:00,2026-11-05 22:45:00,33
+275,142,9,Sleever fault,Breakdown,2026-11-06 00:13:00,2026-11-06 00:57:00,44
+276,144,3,Scheduled CIP,Planned,2026-11-07 06:31:00,2026-11-07 07:28:00,57
+277,145,8,Depalletizer fault,Breakdown,2026-11-07 23:42:00,2026-11-08 00:34:00,52
+278,145,10,Minor stops (aggregated),Minor stop,2026-11-08 02:14:00,2026-11-08 02:25:00,11
+279,146,3,Scheduled CIP,Planned,2026-11-08 14:36:00,2026-11-08 15:26:00,50
+280,146,10,Minor stops (aggregated),Minor stop,2026-11-08 15:30:00,2026-11-08 15:48:00,18
+281,146,6,Product changeover,Changeover,2026-11-08 17:11:00,2026-11-08 17:59:00,48
+282,147,6,Filler valve fault,Breakdown,2026-11-09 14:10:00,2026-11-09 14:48:00,38
+283,147,6,Product changeover,Changeover,2026-11-09 16:47:00,2026-11-09 17:24:00,37
+284,148,1,Centrifuge throughput limit,Upstream,2026-11-10 07:35:00,2026-11-10 07:58:00,23
+285,148,6,Product changeover,Changeover,2026-11-10 10:14:00,2026-11-10 10:48:00,34
+286,149,6,Product changeover,Changeover,2026-11-10 15:15:00,2026-11-10 16:38:00,83
+287,151,5,Can/lid shortage,Material,2026-11-11 09:28:00,2026-11-11 10:10:00,42
+288,152,6,Filler valve fault,Breakdown,2026-11-12 14:29:00,2026-11-12 15:12:00,43
+289,152,10,Minor stops (aggregated),Minor stop,2026-11-12 15:48:00,2026-11-12 16:02:00,14
+290,152,6,Product changeover,Changeover,2026-11-12 16:39:00,2026-11-12 17:18:00,39
+291,152,3,Scheduled CIP,Planned,2026-11-12 18:16:00,2026-11-12 19:28:00,72
+292,153,5,Can/lid shortage,Material,2026-11-12 22:09:00,2026-11-12 22:41:00,32
+293,153,6,Product changeover,Changeover,2026-11-12 23:43:00,2026-11-13 00:27:00,44
+294,154,10,Minor stops (aggregated),Minor stop,2026-11-13 07:05:00,2026-11-13 07:19:00,14
+295,154,7,Seamer jam,Breakdown,2026-11-13 08:07:00,2026-11-13 08:48:00,41
+296,154,7,Seamer jam,Breakdown,2026-11-13 08:48:00,2026-11-13 09:25:00,37
+297,155,6,Product changeover,Changeover,2026-11-13 16:36:00,2026-11-13 17:15:00,39
+298,156,3,Scheduled CIP,Planned,2026-11-13 23:18:00,2026-11-14 00:17:00,59
+299,156,10,Minor stops (aggregated),Minor stop,2026-11-14 01:30:00,2026-11-14 01:43:00,13
+300,156,2,BBT not ready / QA hold,Upstream,2026-11-14 03:06:00,2026-11-14 03:40:00,34
+301,157,6,Product changeover,Changeover,2026-11-14 08:01:00,2026-11-14 08:35:00,34
+302,158,1,Centrifuge throughput limit,Upstream,2026-11-16 07:22:00,2026-11-16 07:58:00,36
+303,158,3,Scheduled CIP,Planned,2026-11-16 08:25:00,2026-11-16 09:36:00,71
+304,158,10,Minor stops (aggregated),Minor stop,2026-11-16 10:03:00,2026-11-16 10:22:00,19
+305,160,3,Scheduled CIP,Planned,2026-11-16 23:53:00,2026-11-17 00:57:00,64
+306,160,6,Product changeover,Changeover,2026-11-17 01:21:00,2026-11-17 01:52:00,31
+307,161,10,Minor stops (aggregated),Minor stop,2026-11-17 06:16:00,2026-11-17 06:30:00,14
+308,161,3,Scheduled CIP,Planned,2026-11-17 07:45:00,2026-11-17 08:37:00,52
+309,162,5,Can/lid shortage,Material,2026-11-18 01:15:00,2026-11-18 01:49:00,34
+310,163,2,BBT not ready / QA hold,Upstream,2026-11-18 15:05:00,2026-11-18 15:46:00,41
+311,163,10,Minor stops (aggregated),Minor stop,2026-11-18 16:14:00,2026-11-18 16:24:00,10
+312,163,3,Scheduled CIP,Planned,2026-11-18 17:25:00,2026-11-18 18:29:00,64
+313,164,3,Scheduled CIP,Planned,2026-11-18 23:00:00,2026-11-18 23:57:00,57
+314,164,10,Minor stops (aggregated),Minor stop,2026-11-19 00:01:00,2026-11-19 00:09:00,8
+315,164,7,Seamer jam,Breakdown,2026-11-19 01:17:00,2026-11-19 01:46:00,29
+316,164,6,Product changeover,Changeover,2026-11-19 02:15:00,2026-11-19 02:49:00,34
+317,165,11,Filler valve fault,Breakdown,2026-08-21 06:27:00,2026-08-21 07:30:00,63
+318,165,12,Seamer jam,Breakdown,2026-08-21 07:54:00,2026-08-21 08:16:00,22
+319,165,5,Can/lid shortage,Material,2026-08-21 09:16:00,2026-08-21 09:59:00,43
+320,165,15,Minor stops (aggregated),Minor stop,2026-08-21 10:24:00,2026-08-21 10:36:00,12
+321,166,11,Product changeover,Changeover,2026-08-21 14:34:00,2026-08-21 15:07:00,33
+322,167,3,Scheduled CIP,Planned,2026-08-21 22:31:00,2026-08-21 23:32:00,61
+323,167,13,Depalletizer fault,Breakdown,2026-08-22 00:14:00,2026-08-22 00:44:00,30
+324,167,11,Format changeover,Changeover,2026-08-22 01:17:00,2026-08-22 02:38:00,81
+325,167,11,Product changeover,Changeover,2026-08-22 03:15:00,2026-08-22 04:04:00,49
+326,168,12,Seamer jam,Breakdown,2026-08-22 09:24:00,2026-08-22 10:14:00,50
+327,169,15,Minor stops (aggregated),Minor stop,2026-08-23 07:14:00,2026-08-23 07:25:00,11
+328,169,5,Can/lid shortage,Material,2026-08-23 08:23:00,2026-08-23 08:42:00,19
+329,169,11,Product changeover,Changeover,2026-08-23 09:24:00,2026-08-23 10:12:00,48
+330,170,12,Seamer jam,Breakdown,2026-08-23 16:46:00,2026-08-23 17:23:00,37
+331,171,11,Filler valve fault,Breakdown,2026-08-24 06:19:00,2026-08-24 07:06:00,47
+332,171,11,Filler valve fault,Breakdown,2026-08-24 07:07:00,2026-08-24 07:31:00,24
+333,171,11,Product changeover,Changeover,2026-08-24 07:53:00,2026-08-24 08:40:00,47
+334,171,15,Minor stops (aggregated),Minor stop,2026-08-24 08:48:00,2026-08-24 09:07:00,19
+335,171,11,Format changeover,Changeover,2026-08-24 09:11:00,2026-08-24 10:14:00,63
+336,171,14,Sleever fault,Breakdown,2026-08-24 10:39:00,2026-08-24 11:44:00,65
+337,172,12,Seamer jam,Breakdown,2026-08-24 14:13:00,2026-08-24 14:44:00,31
+338,172,11,Product changeover,Changeover,2026-08-24 16:05:00,2026-08-24 16:40:00,35
+339,172,15,Minor stops (aggregated),Minor stop,2026-08-24 17:38:00,2026-08-24 17:46:00,8
+340,173,11,Product changeover,Changeover,2026-08-25 14:22:00,2026-08-25 15:12:00,50
+341,173,12,Seamer jam,Breakdown,2026-08-25 16:27:00,2026-08-25 17:06:00,39
+342,174,15,Minor stops (aggregated),Minor stop,2026-08-26 08:11:00,2026-08-26 08:28:00,17
+343,175,12,Seamer jam,Breakdown,2026-08-26 14:49:00,2026-08-26 15:11:00,22
+344,175,11,Format changeover,Changeover,2026-08-26 15:53:00,2026-08-26 17:21:00,88
+345,175,15,Minor stops (aggregated),Minor stop,2026-08-26 17:29:00,2026-08-26 17:44:00,15
+346,175,11,Product changeover,Changeover,2026-08-26 18:17:00,2026-08-26 19:34:00,77
+347,176,15,Minor stops (aggregated),Minor stop,2026-08-27 06:47:00,2026-08-27 06:55:00,8
+348,178,12,Seamer jam,Breakdown,2026-08-27 23:22:00,2026-08-28 00:03:00,41
+349,178,11,Product changeover,Changeover,2026-08-28 00:09:00,2026-08-28 00:57:00,48
+350,178,15,Minor stops (aggregated),Minor stop,2026-08-28 02:30:00,2026-08-28 02:45:00,15
+351,179,11,Format changeover,Changeover,2026-08-28 07:33:00,2026-08-28 08:59:00,86
+352,179,11,Product changeover,Changeover,2026-08-28 09:42:00,2026-08-28 10:29:00,47
+353,181,11,Product changeover,Changeover,2026-08-29 22:47:00,2026-08-29 23:21:00,34
+354,182,12,Seamer jam,Breakdown,2026-08-31 06:42:00,2026-08-31 07:21:00,39
+355,182,5,Can/lid shortage,Material,2026-08-31 08:07:00,2026-08-31 08:48:00,41
+356,183,15,Minor stops (aggregated),Minor stop,2026-08-31 14:30:00,2026-08-31 14:35:00,5
+357,183,11,Product changeover,Changeover,2026-08-31 15:43:00,2026-08-31 16:23:00,40
+358,183,12,Seamer jam,Breakdown,2026-08-31 16:55:00,2026-08-31 18:01:00,66
+359,184,13,Depalletizer fault,Breakdown,2026-09-01 00:53:00,2026-09-01 02:07:00,74
+360,185,11,Filler valve fault,Breakdown,2026-09-01 08:00:00,2026-09-01 08:31:00,31
+361,186,15,Minor stops (aggregated),Minor stop,2026-09-01 17:06:00,2026-09-01 17:24:00,18
+362,187,15,Minor stops (aggregated),Minor stop,2026-09-02 06:34:00,2026-09-02 06:42:00,8
+363,187,12,Seamer jam,Breakdown,2026-09-02 06:48:00,2026-09-02 07:57:00,69
+364,188,11,Planned PM,Planned,2026-09-02 14:03:00,2026-09-02 15:51:00,108
+365,188,14,Sleever fault,Breakdown,2026-09-02 15:55:00,2026-09-02 16:31:00,36
+366,188,15,Minor stops (aggregated),Minor stop,2026-09-02 16:48:00,2026-09-02 16:58:00,10
+367,188,13,Depalletizer fault,Breakdown,2026-09-02 17:15:00,2026-09-02 18:11:00,56
+368,188,11,Product changeover,Changeover,2026-09-02 18:13:00,2026-09-02 18:55:00,42
+369,188,11,Format changeover,Changeover,2026-09-02 18:59:00,2026-09-02 20:16:00,77
+370,189,11,Filler valve fault,Breakdown,2026-09-02 22:52:00,2026-09-02 23:21:00,29
+371,189,12,Seamer jam,Breakdown,2026-09-02 23:53:00,2026-09-03 00:19:00,26
+372,189,12,Seamer jam,Breakdown,2026-09-03 01:16:00,2026-09-03 02:16:00,60
+373,190,5,Can/lid shortage,Material,2026-09-03 06:12:00,2026-09-03 06:46:00,34
+374,190,4,CO2 shortage,Upstream,2026-09-03 08:58:00,2026-09-03 09:27:00,29
+375,191,11,Product changeover,Changeover,2026-09-03 17:21:00,2026-09-03 18:02:00,41
+376,192,15,Minor stops (aggregated),Minor stop,2026-09-04 08:30:00,2026-09-04 08:49:00,19
+377,193,11,Product changeover,Changeover,2026-09-05 06:58:00,2026-09-05 07:30:00,32
+378,193,11,Format changeover,Changeover,2026-09-05 08:52:00,2026-09-05 10:07:00,75
+379,194,15,Minor stops (aggregated),Minor stop,2026-09-05 14:06:00,2026-09-05 14:18:00,12
+380,195,14,Sleever fault,Breakdown,2026-09-05 23:08:00,2026-09-05 23:41:00,33
+381,195,11,Filler valve fault,Breakdown,2026-09-06 01:00:00,2026-09-06 02:13:00,73
+382,195,11,Product changeover,Changeover,2026-09-06 03:09:00,2026-09-06 03:52:00,43
+383,196,15,Minor stops (aggregated),Minor stop,2026-09-06 22:48:00,2026-09-06 22:55:00,7
+384,196,11,Filler valve fault,Breakdown,2026-09-06 23:09:00,2026-09-06 23:56:00,47
+385,196,12,Seamer jam,Breakdown,2026-09-07 00:13:00,2026-09-07 01:05:00,52
+386,197,1,Centrifuge throughput limit,Upstream,2026-09-08 15:13:00,2026-09-08 15:50:00,37
+387,197,11,Product changeover,Changeover,2026-09-08 16:15:00,2026-09-08 16:52:00,37
+388,198,12,Seamer jam,Breakdown,2026-09-08 23:26:00,2026-09-09 00:38:00,72
+389,198,1,Centrifuge fault,Breakdown,2026-09-09 01:27:00,2026-09-09 02:09:00,42
+390,198,15,Minor stops (aggregated),Minor stop,2026-09-09 03:00:00,2026-09-09 03:18:00,18
+391,199,14,Sleever fault,Breakdown,2026-09-09 22:30:00,2026-09-09 23:04:00,34
+392,199,15,Minor stops (aggregated),Minor stop,2026-09-09 23:58:00,2026-09-10 00:11:00,13
+393,199,11,Filler valve fault,Breakdown,2026-09-10 00:28:00,2026-09-10 00:56:00,28
+394,199,11,Product changeover,Changeover,2026-09-10 01:26:00,2026-09-10 01:59:00,33
+395,200,15,Minor stops (aggregated),Minor stop,2026-09-10 07:48:00,2026-09-10 07:54:00,6
+396,200,12,Seamer jam,Breakdown,2026-09-10 09:12:00,2026-09-10 10:20:00,68
+397,201,15,Minor stops (aggregated),Minor stop,2026-09-10 16:10:00,2026-09-10 16:17:00,7
+398,201,11,Filler valve fault,Breakdown,2026-09-10 18:00:00,2026-09-10 18:27:00,27
+399,202,12,Seamer jam,Breakdown,2026-09-10 22:30:00,2026-09-10 23:30:00,60
+400,202,11,Product changeover,Changeover,2026-09-10 23:38:00,2026-09-11 01:13:00,95
+401,202,11,Format changeover,Changeover,2026-09-11 01:22:00,2026-09-11 02:32:00,70
+402,202,15,Minor stops (aggregated),Minor stop,2026-09-11 02:36:00,2026-09-11 02:51:00,15
+403,202,11,Filler valve fault,Breakdown,2026-09-11 03:21:00,2026-09-11 04:12:00,51
+404,203,15,Minor stops (aggregated),Minor stop,2026-09-11 15:50:00,2026-09-11 15:55:00,5
+405,203,12,Seamer jam,Breakdown,2026-09-11 16:55:00,2026-09-11 17:57:00,62
+406,204,12,Seamer jam,Breakdown,2026-09-12 14:17:00,2026-09-12 15:05:00,48
+407,204,15,Minor stops (aggregated),Minor stop,2026-09-12 15:12:00,2026-09-12 15:23:00,11
+408,204,11,Product changeover,Changeover,2026-09-12 16:12:00,2026-09-12 17:01:00,49
+409,204,11,Format changeover,Changeover,2026-09-12 17:41:00,2026-09-12 19:00:00,79
+410,205,3,Scheduled CIP,Planned,2026-09-14 01:20:00,2026-09-14 02:16:00,56
+411,206,3,Scheduled CIP,Planned,2026-09-14 16:04:00,2026-09-14 17:18:00,74
+412,206,15,Minor stops (aggregated),Minor stop,2026-09-14 17:29:00,2026-09-14 17:40:00,11
+413,207,2,BBT not ready / QA hold,Upstream,2026-09-14 22:06:00,2026-09-14 22:59:00,53
+414,207,14,Sleever fault,Breakdown,2026-09-14 22:59:00,2026-09-14 23:44:00,45
+415,207,5,Can/lid shortage,Material,2026-09-15 00:02:00,2026-09-15 00:28:00,26
+416,207,11,Product changeover,Changeover,2026-09-15 00:49:00,2026-09-15 01:26:00,37
+417,207,11,Format changeover,Changeover,2026-09-15 01:44:00,2026-09-15 03:10:00,86
+418,207,13,Depalletizer fault,Breakdown,2026-09-15 03:29:00,2026-09-15 04:10:00,41
+419,208,12,Seamer jam,Breakdown,2026-09-15 06:29:00,2026-09-15 07:26:00,57
+420,209,15,Minor stops (aggregated),Minor stop,2026-09-15 14:59:00,2026-09-15 15:19:00,20
+421,209,11,Format changeover,Changeover,2026-09-15 15:46:00,2026-09-15 16:57:00,71
+422,209,11,Product changeover,Changeover,2026-09-15 18:25:00,2026-09-15 18:56:00,31
+423,210,11,Product changeover,Changeover,2026-09-15 23:24:00,2026-09-15 23:56:00,32
+424,210,11,Format changeover,Changeover,2026-09-16 02:01:00,2026-09-16 03:10:00,69
+425,211,12,Seamer jam,Breakdown,2026-09-16 14:04:00,2026-09-16 14:45:00,41
+426,211,13,Depalletizer fault,Breakdown,2026-09-16 14:56:00,2026-09-16 15:25:00,29
+427,211,11,Planned PM,Planned,2026-09-16 15:36:00,2026-09-16 17:36:00,120
+428,211,2,BBT not ready / QA hold,Upstream,2026-09-16 17:52:00,2026-09-16 18:45:00,53
+429,211,15,Minor stops (aggregated),Minor stop,2026-09-16 19:17:00,2026-09-16 19:23:00,6
+430,212,12,Seamer jam,Breakdown,2026-09-16 22:57:00,2026-09-16 23:34:00,37
+431,212,14,Sleever fault,Breakdown,2026-09-17 00:44:00,2026-09-17 01:50:00,66
+432,213,11,Format changeover,Changeover,2026-09-17 06:06:00,2026-09-17 07:33:00,87
+433,213,11,Product changeover,Changeover,2026-09-17 07:53:00,2026-09-17 08:23:00,30
+434,213,15,Minor stops (aggregated),Minor stop,2026-09-17 09:52:00,2026-09-17 09:58:00,6
+435,214,3,Scheduled CIP,Planned,2026-09-17 14:17:00,2026-09-17 15:30:00,73
+436,214,11,Product changeover,Changeover,2026-09-17 16:09:00,2026-09-17 16:44:00,35
+437,214,12,Seamer jam,Breakdown,2026-09-17 17:34:00,2026-09-17 18:21:00,47
+438,215,12,Seamer jam,Breakdown,2026-09-17 22:45:00,2026-09-17 23:25:00,40
+439,215,15,Minor stops (aggregated),Minor stop,2026-09-18 00:38:00,2026-09-18 00:51:00,13
+440,215,3,Scheduled CIP,Planned,2026-09-18 01:03:00,2026-09-18 02:12:00,69
+441,216,14,Sleever fault,Breakdown,2026-09-18 14:56:00,2026-09-18 15:41:00,45
+442,216,15,Minor stops (aggregated),Minor stop,2026-09-18 17:32:00,2026-09-18 17:50:00,18
+443,217,14,Sleever fault,Breakdown,2026-09-19 00:41:00,2026-09-19 01:51:00,70
+444,218,12,Seamer jam,Breakdown,2026-09-19 06:28:00,2026-09-19 07:36:00,68
+445,218,11,Filler valve fault,Breakdown,2026-09-19 08:20:00,2026-09-19 09:33:00,73
+446,218,11,Format changeover,Changeover,2026-09-19 10:04:00,2026-09-19 11:21:00,77
+447,218,11,Product changeover,Changeover,2026-09-19 11:22:00,2026-09-19 11:53:00,31
+448,219,11,Product changeover,Changeover,2026-09-20 06:20:00,2026-09-20 06:55:00,35
+449,219,11,Format changeover,Changeover,2026-09-20 07:19:00,2026-09-20 08:44:00,85
+450,219,15,Minor stops (aggregated),Minor stop,2026-09-20 09:44:00,2026-09-20 09:49:00,5
+451,219,11,Filler valve fault,Breakdown,2026-09-20 10:05:00,2026-09-20 10:37:00,32
+452,220,15,Minor stops (aggregated),Minor stop,2026-09-21 07:18:00,2026-09-21 07:35:00,17
+453,220,11,Filler valve fault,Breakdown,2026-09-21 08:25:00,2026-09-21 08:47:00,22
+454,220,11,Filler valve fault,Breakdown,2026-09-21 10:08:00,2026-09-21 10:45:00,37
+455,221,12,Seamer jam,Breakdown,2026-09-21 14:56:00,2026-09-21 15:57:00,61
+456,221,3,Scheduled CIP,Planned,2026-09-21 16:46:00,2026-09-21 17:59:00,73
+457,222,13,Depalletizer fault,Breakdown,2026-09-22 07:17:00,2026-09-22 08:00:00,43
+458,222,5,Can/lid shortage,Material,2026-09-22 09:06:00,2026-09-22 09:36:00,30
+459,222,11,Product changeover,Changeover,2026-09-22 09:45:00,2026-09-22 10:33:00,48
+460,224,12,Seamer jam,Breakdown,2026-09-22 22:17:00,2026-09-22 22:51:00,34
+461,224,11,Product changeover,Changeover,2026-09-23 00:01:00,2026-09-23 00:38:00,37
+462,224,15,Minor stops (aggregated),Minor stop,2026-09-23 02:00:00,2026-09-23 02:19:00,19
+463,225,12,Seamer jam,Breakdown,2026-09-23 14:51:00,2026-09-23 15:17:00,26
+464,225,2,BBT not ready / QA hold,Upstream,2026-09-23 16:41:00,2026-09-23 17:22:00,41
+465,225,15,Minor stops (aggregated),Minor stop,2026-09-23 18:34:00,2026-09-23 18:45:00,11
+466,226,15,Minor stops (aggregated),Minor stop,2026-09-23 22:45:00,2026-09-23 23:02:00,17
+467,226,13,Depalletizer fault,Breakdown,2026-09-23 23:45:00,2026-09-24 00:46:00,61
+468,227,14,Sleever fault,Breakdown,2026-09-24 14:07:00,2026-09-24 14:48:00,41
+469,227,15,Minor stops (aggregated),Minor stop,2026-09-24 15:36:00,2026-09-24 15:45:00,9
+470,227,1,Centrifuge throughput limit,Upstream,2026-09-24 16:22:00,2026-09-24 16:45:00,23
+471,227,14,Sleever fault,Breakdown,2026-09-24 16:46:00,2026-09-24 17:19:00,33
+472,227,11,Planned PM,Planned,2026-09-24 17:59:00,2026-09-24 19:25:00,86
+473,228,15,Minor stops (aggregated),Minor stop,2026-09-24 22:09:00,2026-09-24 22:22:00,13
+474,228,11,Filler valve fault,Breakdown,2026-09-24 23:47:00,2026-09-25 01:04:00,77
+475,229,11,Filler valve fault,Breakdown,2026-09-25 06:44:00,2026-09-25 07:32:00,48
+476,231,15,Minor stops (aggregated),Minor stop,2026-09-26 06:35:00,2026-09-26 06:53:00,18
+477,231,11,Format changeover,Changeover,2026-09-26 06:53:00,2026-09-26 08:05:00,72
+478,231,11,Product changeover,Changeover,2026-09-26 09:05:00,2026-09-26 09:35:00,30
+479,231,12,Seamer jam,Breakdown,2026-09-26 10:06:00,2026-09-26 10:47:00,41
+480,232,15,Minor stops (aggregated),Minor stop,2026-09-27 06:37:00,2026-09-27 06:53:00,16
+481,232,12,Seamer jam,Breakdown,2026-09-27 08:15:00,2026-09-27 09:07:00,52
+482,233,15,Minor stops (aggregated),Minor stop,2026-09-27 14:15:00,2026-09-27 14:28:00,13
+483,233,11,Product changeover,Changeover,2026-09-27 14:48:00,2026-09-27 16:15:00,87
+484,233,12,Seamer jam,Breakdown,2026-09-27 16:15:00,2026-09-27 17:26:00,71
+485,234,15,Minor stops (aggregated),Minor stop,2026-09-28 07:51:00,2026-09-28 08:10:00,19
+486,234,11,Planned PM,Planned,2026-09-28 10:06:00,2026-09-28 11:59:00,113
+487,235,11,Product changeover,Changeover,2026-09-28 14:41:00,2026-09-28 15:28:00,47
+488,235,14,Sleever fault,Breakdown,2026-09-28 15:40:00,2026-09-28 16:52:00,72
+489,236,13,Depalletizer fault,Breakdown,2026-09-29 06:58:00,2026-09-29 07:23:00,25
+490,236,12,Seamer jam,Breakdown,2026-09-29 08:31:00,2026-09-29 09:29:00,58
+491,236,15,Minor stops (aggregated),Minor stop,2026-09-29 10:15:00,2026-09-29 10:32:00,17
+492,237,15,Minor stops (aggregated),Minor stop,2026-09-29 22:35:00,2026-09-29 22:53:00,18
+493,237,11,Product changeover,Changeover,2026-09-29 23:33:00,2026-09-30 00:15:00,42
+494,237,11,Format changeover,Changeover,2026-09-30 01:01:00,2026-09-30 02:04:00,63
+495,237,3,Scheduled CIP,Planned,2026-09-30 02:51:00,2026-09-30 03:43:00,52
+496,238,15,Minor stops (aggregated),Minor stop,2026-09-30 06:06:00,2026-09-30 06:26:00,20
+497,239,15,Minor stops (aggregated),Minor stop,2026-09-30 15:06:00,2026-09-30 15:13:00,7
+498,239,14,Sleever fault,Breakdown,2026-09-30 15:27:00,2026-09-30 15:59:00,32
+499,239,13,Depalletizer fault,Breakdown,2026-09-30 17:13:00,2026-09-30 18:15:00,62
+500,240,11,Filler valve fault,Breakdown,2026-10-01 07:28:00,2026-10-01 08:08:00,40
+501,240,11,Product changeover,Changeover,2026-10-01 08:19:00,2026-10-01 09:09:00,50
+502,240,15,Minor stops (aggregated),Minor stop,2026-10-01 09:57:00,2026-10-01 10:03:00,6
+503,241,15,Minor stops (aggregated),Minor stop,2026-10-01 14:46:00,2026-10-01 14:59:00,13
+504,241,11,Filler valve fault,Breakdown,2026-10-01 16:25:00,2026-10-01 16:55:00,30
+505,241,11,Product changeover,Changeover,2026-10-01 17:30:00,2026-10-01 18:13:00,43
+506,242,3,Scheduled CIP,Planned,2026-10-01 22:21:00,2026-10-01 23:28:00,67
+507,242,15,Minor stops (aggregated),Minor stop,2026-10-01 23:30:00,2026-10-01 23:40:00,10
+508,243,14,Sleever fault,Breakdown,2026-10-02 09:25:00,2026-10-02 10:12:00,47
+509,244,11,Product changeover,Changeover,2026-10-02 14:32:00,2026-10-02 15:14:00,42
+510,244,11,Format changeover,Changeover,2026-10-02 16:38:00,2026-10-02 17:43:00,65
+511,244,11,Filler valve fault,Breakdown,2026-10-02 17:44:00,2026-10-02 18:18:00,34
+512,245,11,Planned PM,Planned,2026-10-03 06:33:00,2026-10-03 08:27:00,114
+513,245,11,Filler valve fault,Breakdown,2026-10-03 09:38:00,2026-10-03 10:12:00,34
+514,245,11,Filler valve fault,Breakdown,2026-10-03 10:35:00,2026-10-03 11:16:00,41
+515,246,12,Seamer jam,Breakdown,2026-10-05 14:21:00,2026-10-05 14:47:00,26
+516,246,11,Format changeover,Changeover,2026-10-05 15:37:00,2026-10-05 17:06:00,89
+517,246,11,Product changeover,Changeover,2026-10-05 17:31:00,2026-10-05 18:10:00,39
+518,246,12,Seamer jam,Breakdown,2026-10-05 18:23:00,2026-10-05 18:53:00,30
+519,247,14,Sleever fault,Breakdown,2026-10-05 23:16:00,2026-10-05 23:41:00,25
+520,247,3,Scheduled CIP,Planned,2026-10-06 01:19:00,2026-10-06 02:30:00,71
+521,248,11,Filler valve fault,Breakdown,2026-10-06 06:53:00,2026-10-06 07:43:00,50
+522,248,15,Minor stops (aggregated),Minor stop,2026-10-06 08:36:00,2026-10-06 08:45:00,9
+523,249,11,Format changeover,Changeover,2026-10-06 15:05:00,2026-10-06 16:23:00,78
+524,249,11,Product changeover,Changeover,2026-10-06 17:28:00,2026-10-06 18:08:00,40
+525,249,15,Minor stops (aggregated),Minor stop,2026-10-06 18:31:00,2026-10-06 18:38:00,7
+526,249,13,Depalletizer fault,Breakdown,2026-10-06 19:05:00,2026-10-06 19:35:00,30
+527,250,15,Minor stops (aggregated),Minor stop,2026-10-07 06:34:00,2026-10-07 06:53:00,19
+528,250,11,Product changeover,Changeover,2026-10-07 06:53:00,2026-10-07 07:26:00,33
+529,250,12,Seamer jam,Breakdown,2026-10-07 08:29:00,2026-10-07 09:01:00,32
+530,250,11,Format changeover,Changeover,2026-10-07 09:54:00,2026-10-07 11:14:00,80
+531,251,11,Filler valve fault,Breakdown,2026-10-07 15:59:00,2026-10-07 17:01:00,62
+532,251,15,Minor stops (aggregated),Minor stop,2026-10-07 18:23:00,2026-10-07 18:41:00,18
+533,252,15,Minor stops (aggregated),Minor stop,2026-10-07 22:28:00,2026-10-07 22:39:00,11
+534,252,13,Depalletizer fault,Breakdown,2026-10-07 23:00:00,2026-10-07 23:58:00,58
+535,252,11,Filler valve fault,Breakdown,2026-10-08 00:11:00,2026-10-08 01:13:00,62
+536,252,11,Product changeover,Changeover,2026-10-08 01:49:00,2026-10-08 02:21:00,32
+537,252,11,Format changeover,Changeover,2026-10-08 02:41:00,2026-10-08 03:59:00,78
+538,253,12,Seamer jam,Breakdown,2026-10-08 07:05:00,2026-10-08 08:01:00,56
+539,253,1,Centrifuge throughput limit,Upstream,2026-10-08 09:11:00,2026-10-08 09:35:00,24
+540,254,11,Product changeover,Changeover,2026-10-09 23:05:00,2026-10-09 23:53:00,48
+541,254,11,Format changeover,Changeover,2026-10-10 01:00:00,2026-10-10 02:13:00,73
+542,255,13,Depalletizer fault,Breakdown,2026-10-10 16:58:00,2026-10-10 17:50:00,52
+543,257,15,Minor stops (aggregated),Minor stop,2026-10-12 14:07:00,2026-10-12 14:25:00,18
+544,257,3,Scheduled CIP,Planned,2026-10-12 15:26:00,2026-10-12 16:26:00,60
+545,258,15,Minor stops (aggregated),Minor stop,2026-10-12 22:57:00,2026-10-12 23:05:00,8
+546,258,11,Product changeover,Changeover,2026-10-12 23:56:00,2026-10-13 00:27:00,31
+547,258,3,Scheduled CIP,Planned,2026-10-13 00:50:00,2026-10-13 01:45:00,55
+548,259,15,Minor stops (aggregated),Minor stop,2026-10-13 06:25:00,2026-10-13 06:43:00,18
+549,259,13,Depalletizer fault,Breakdown,2026-10-13 07:08:00,2026-10-13 08:00:00,52
+550,260,11,Product changeover,Changeover,2026-10-13 22:21:00,2026-10-13 22:58:00,37
+551,260,12,Seamer jam,Breakdown,2026-10-13 23:47:00,2026-10-14 00:30:00,43
+552,261,11,Product changeover,Changeover,2026-10-14 08:02:00,2026-10-14 08:51:00,49
+553,261,12,Seamer jam,Breakdown,2026-10-14 10:02:00,2026-10-14 10:35:00,33
+554,262,5,Can/lid shortage,Material,2026-10-14 16:05:00,2026-10-14 16:47:00,42
+555,263,14,Sleever fault,Breakdown,2026-10-14 22:52:00,2026-10-15 00:01:00,69
+556,263,11,Product changeover,Changeover,2026-10-15 00:16:00,2026-10-15 01:42:00,86
+557,263,11,Format changeover,Changeover,2026-10-15 02:26:00,2026-10-15 03:36:00,70
+558,264,11,Product changeover,Changeover,2026-10-15 14:23:00,2026-10-15 15:11:00,48
+559,264,11,Format changeover,Changeover,2026-10-15 16:32:00,2026-10-15 17:56:00,84
+560,265,15,Minor stops (aggregated),Minor stop,2026-10-15 22:16:00,2026-10-15 22:33:00,17
+561,265,12,Seamer jam,Breakdown,2026-10-16 00:31:00,2026-10-16 01:44:00,73
+562,266,2,BBT not ready / QA hold,Upstream,2026-10-16 06:22:00,2026-10-16 06:55:00,33
+563,266,11,Format changeover,Changeover,2026-10-16 07:01:00,2026-10-16 08:18:00,77
+564,266,11,Product changeover,Changeover,2026-10-16 08:27:00,2026-10-16 08:58:00,31
+565,266,1,Centrifuge throughput limit,Upstream,2026-10-16 09:02:00,2026-10-16 09:31:00,29
+566,266,15,Minor stops (aggregated),Minor stop,2026-10-16 10:18:00,2026-10-16 10:30:00,12
+567,267,15,Minor stops (aggregated),Minor stop,2026-10-16 14:14:00,2026-10-16 14:32:00,18
+568,268,11,Product changeover,Changeover,2026-10-17 14:10:00,2026-10-17 14:54:00,44
+569,268,12,Seamer jam,Breakdown,2026-10-17 15:14:00,2026-10-17 15:48:00,34
+570,268,15,Minor stops (aggregated),Minor stop,2026-10-17 16:12:00,2026-10-17 16:24:00,12
+571,268,11,Planned PM,Planned,2026-10-17 16:52:00,2026-10-17 18:43:00,111
+572,268,12,Seamer jam,Breakdown,2026-10-17 18:54:00,2026-10-17 20:08:00,74
+573,269,15,Minor stops (aggregated),Minor stop,2026-10-17 23:24:00,2026-10-17 23:42:00,18
+574,269,12,Seamer jam,Breakdown,2026-10-18 01:17:00,2026-10-18 02:21:00,64
+575,270,11,Format changeover,Changeover,2026-10-18 06:25:00,2026-10-18 07:35:00,70
+576,270,11,Product changeover,Changeover,2026-10-18 08:19:00,2026-10-18 09:06:00,47
+577,270,3,Scheduled CIP,Planned,2026-10-18 09:58:00,2026-10-18 10:51:00,53
+578,271,15,Minor stops (aggregated),Minor stop,2026-10-18 14:18:00,2026-10-18 14:30:00,12
+579,271,12,Seamer jam,Breakdown,2026-10-18 15:45:00,2026-10-18 16:40:00,55
+580,271,3,Scheduled CIP,Planned,2026-10-18 16:44:00,2026-10-18 17:40:00,56
+581,272,11,Planned PM,Planned,2026-10-18 22:33:00,2026-10-18 23:58:00,85
+582,272,15,Minor stops (aggregated),Minor stop,2026-10-19 00:24:00,2026-10-19 00:42:00,18
+583,272,1,Centrifuge throughput limit,Upstream,2026-10-19 01:18:00,2026-10-19 01:41:00,23
+584,272,13,Depalletizer fault,Breakdown,2026-10-19 02:18:00,2026-10-19 03:25:00,67
+585,272,11,Product changeover,Changeover,2026-10-19 03:35:00,2026-10-19 04:23:00,48
+586,273,12,Seamer jam,Breakdown,2026-10-19 14:46:00,2026-10-19 16:00:00,74
+587,273,11,Filler valve fault,Breakdown,2026-10-19 16:44:00,2026-10-19 17:23:00,39
+588,273,12,Seamer jam,Breakdown,2026-10-19 18:02:00,2026-10-19 19:19:00,77
+589,273,15,Minor stops (aggregated),Minor stop,2026-10-19 19:21:00,2026-10-19 19:34:00,13
+590,274,12,Seamer jam,Breakdown,2026-10-19 22:00:00,2026-10-19 23:18:00,78
+591,274,15,Minor stops (aggregated),Minor stop,2026-10-19 23:50:00,2026-10-20 00:09:00,19
+592,275,4,CO2 shortage,Upstream,2026-10-20 06:58:00,2026-10-20 07:35:00,37
+593,275,15,Minor stops (aggregated),Minor stop,2026-10-20 08:01:00,2026-10-20 08:06:00,5
+594,275,3,Scheduled CIP,Planned,2026-10-20 09:07:00,2026-10-20 10:03:00,56
+595,275,11,Filler valve fault,Breakdown,2026-10-20 10:20:00,2026-10-20 10:55:00,35
+596,276,15,Minor stops (aggregated),Minor stop,2026-10-20 14:29:00,2026-10-20 14:40:00,11
+597,276,12,Seamer jam,Breakdown,2026-10-20 15:12:00,2026-10-20 15:38:00,26
+598,276,11,Product changeover,Changeover,2026-10-20 16:26:00,2026-10-20 17:00:00,34
+599,277,15,Minor stops (aggregated),Minor stop,2026-10-21 00:27:00,2026-10-21 00:42:00,15
+600,279,15,Minor stops (aggregated),Minor stop,2026-10-21 16:16:00,2026-10-21 16:31:00,15
+601,279,11,Product changeover,Changeover,2026-10-21 17:49:00,2026-10-21 18:27:00,38
+602,280,11,Filler valve fault,Breakdown,2026-10-21 22:01:00,2026-10-21 22:53:00,52
+603,281,2,BBT not ready / QA hold,Upstream,2026-10-22 06:53:00,2026-10-22 08:20:00,87
+604,281,15,Minor stops (aggregated),Minor stop,2026-10-22 09:42:00,2026-10-22 09:58:00,16
+605,282,11,Product changeover,Changeover,2026-10-23 07:17:00,2026-10-23 08:03:00,46
+606,282,11,Format changeover,Changeover,2026-10-23 08:22:00,2026-10-23 09:26:00,64
+607,282,5,Can/lid shortage,Material,2026-10-23 09:54:00,2026-10-23 10:14:00,20
+608,284,12,Seamer jam,Breakdown,2026-10-23 22:47:00,2026-10-24 00:03:00,76
+609,284,14,Sleever fault,Breakdown,2026-10-24 00:09:00,2026-10-24 00:38:00,29
+610,284,15,Minor stops (aggregated),Minor stop,2026-10-24 00:52:00,2026-10-24 00:58:00,6
+611,284,12,Seamer jam,Breakdown,2026-10-24 01:13:00,2026-10-24 01:55:00,42
+612,284,11,Product changeover,Changeover,2026-10-24 01:58:00,2026-10-24 02:31:00,33
+613,285,12,Seamer jam,Breakdown,2026-10-24 06:42:00,2026-10-24 07:28:00,46
+614,285,3,Scheduled CIP,Planned,2026-10-24 09:18:00,2026-10-24 10:21:00,63
+615,286,11,Planned PM,Planned,2026-10-26 06:01:00,2026-10-26 07:02:00,61
+616,287,15,Minor stops (aggregated),Minor stop,2026-10-26 22:19:00,2026-10-26 22:29:00,10
+617,287,11,Product changeover,Changeover,2026-10-26 22:31:00,2026-10-26 23:08:00,37
+618,287,11,Format changeover,Changeover,2026-10-27 00:12:00,2026-10-27 01:41:00,89
+619,288,12,Seamer jam,Breakdown,2026-10-27 23:26:00,2026-10-28 00:34:00,68
+620,288,15,Minor stops (aggregated),Minor stop,2026-10-28 02:27:00,2026-10-28 02:45:00,18
+621,289,3,Scheduled CIP,Planned,2026-10-28 06:50:00,2026-10-28 07:45:00,55
+622,289,12,Seamer jam,Breakdown,2026-10-28 07:45:00,2026-10-28 08:38:00,53
+623,290,11,Filler valve fault,Breakdown,2026-10-28 14:26:00,2026-10-28 15:38:00,72
+624,290,3,Scheduled CIP,Planned,2026-10-28 15:59:00,2026-10-28 17:00:00,61
+625,290,11,Format changeover,Changeover,2026-10-28 17:43:00,2026-10-28 18:58:00,75
+626,290,11,Product changeover,Changeover,2026-10-28 19:07:00,2026-10-28 19:50:00,43
+627,291,11,Format changeover,Changeover,2026-10-28 23:03:00,2026-10-29 00:30:00,87
+628,291,11,Product changeover,Changeover,2026-10-29 01:39:00,2026-10-29 02:23:00,44
+629,291,11,Filler valve fault,Breakdown,2026-10-29 03:04:00,2026-10-29 04:09:00,65
+630,292,12,Seamer jam,Breakdown,2026-10-29 09:18:00,2026-10-29 10:34:00,76
+631,293,15,Minor stops (aggregated),Minor stop,2026-10-29 14:20:00,2026-10-29 14:40:00,20
+632,293,5,Can/lid shortage,Material,2026-10-29 15:42:00,2026-10-29 16:08:00,26
+633,293,12,Seamer jam,Breakdown,2026-10-29 16:38:00,2026-10-29 17:47:00,69
+634,294,15,Minor stops (aggregated),Minor stop,2026-10-30 06:13:00,2026-10-30 06:27:00,14
+635,294,11,Product changeover,Changeover,2026-10-30 06:39:00,2026-10-30 07:24:00,45
+636,294,11,Format changeover,Changeover,2026-10-30 08:09:00,2026-10-30 09:26:00,77
+637,294,11,Filler valve fault,Breakdown,2026-10-30 10:03:00,2026-10-30 10:31:00,28
+638,295,11,Product changeover,Changeover,2026-10-30 14:01:00,2026-10-30 15:24:00,83
+639,295,15,Minor stops (aggregated),Minor stop,2026-10-30 15:48:00,2026-10-30 16:06:00,18
+640,295,1,Centrifuge throughput limit,Upstream,2026-10-30 17:19:00,2026-10-30 18:02:00,43
+641,296,15,Minor stops (aggregated),Minor stop,2026-10-30 23:14:00,2026-10-30 23:30:00,16
+642,296,12,Seamer jam,Breakdown,2026-10-31 01:33:00,2026-10-31 02:03:00,30
+643,297,11,Product changeover,Changeover,2026-10-31 22:51:00,2026-10-31 23:41:00,50
+644,297,12,Seamer jam,Breakdown,2026-11-01 00:14:00,2026-11-01 01:26:00,72
+645,297,11,Format changeover,Changeover,2026-11-01 02:20:00,2026-11-01 03:26:00,66
+646,297,15,Minor stops (aggregated),Minor stop,2026-11-01 03:43:00,2026-11-01 03:55:00,12
+647,298,3,Scheduled CIP,Planned,2026-11-01 07:14:00,2026-11-01 08:21:00,67
+648,299,12,Seamer jam,Breakdown,2026-11-03 06:47:00,2026-11-03 07:17:00,30
+649,299,15,Minor stops (aggregated),Minor stop,2026-11-03 07:31:00,2026-11-03 07:37:00,6
+650,299,12,Seamer jam,Breakdown,2026-11-03 08:58:00,2026-11-03 09:51:00,53
+651,300,15,Minor stops (aggregated),Minor stop,2026-11-03 14:54:00,2026-11-03 15:03:00,9
+652,300,11,Filler valve fault,Breakdown,2026-11-03 16:16:00,2026-11-03 17:33:00,77
+653,300,11,Product changeover,Changeover,2026-11-03 18:47:00,2026-11-03 19:36:00,49
+654,301,3,Scheduled CIP,Planned,2026-11-04 07:31:00,2026-11-04 08:25:00,54
+655,301,2,BBT not ready / QA hold,Upstream,2026-11-04 08:53:00,2026-11-04 09:36:00,43
+656,302,12,Seamer jam,Breakdown,2026-11-04 14:00:00,2026-11-04 14:51:00,51
+657,302,11,Product changeover,Changeover,2026-11-04 15:17:00,2026-11-04 16:02:00,45
+658,302,14,Sleever fault,Breakdown,2026-11-04 16:52:00,2026-11-04 18:09:00,77
+659,302,15,Minor stops (aggregated),Minor stop,2026-11-04 18:40:00,2026-11-04 18:53:00,13
+660,303,12,Seamer jam,Breakdown,2026-11-04 22:33:00,2026-11-04 23:29:00,56
+661,303,3,Scheduled CIP,Planned,2026-11-05 00:32:00,2026-11-05 01:37:00,65
+662,304,11,Filler valve fault,Breakdown,2026-11-05 06:23:00,2026-11-05 07:27:00,64
+663,304,13,Depalletizer fault,Breakdown,2026-11-05 07:41:00,2026-11-05 08:06:00,25
+664,304,3,Scheduled CIP,Planned,2026-11-05 09:02:00,2026-11-05 09:52:00,50
+665,304,15,Minor stops (aggregated),Minor stop,2026-11-05 10:03:00,2026-11-05 10:16:00,13
+666,305,15,Minor stops (aggregated),Minor stop,2026-11-05 15:40:00,2026-11-05 15:58:00,18
+667,306,3,Scheduled CIP,Planned,2026-11-05 22:57:00,2026-11-05 23:52:00,55
+668,306,15,Minor stops (aggregated),Minor stop,2026-11-06 00:31:00,2026-11-06 00:38:00,7
+669,306,12,Seamer jam,Breakdown,2026-11-06 01:01:00,2026-11-06 01:50:00,49
+670,306,11,Product changeover,Changeover,2026-11-06 02:57:00,2026-11-06 03:31:00,34
+671,307,12,Seamer jam,Breakdown,2026-11-06 14:02:00,2026-11-06 14:26:00,24
+672,308,12,Seamer jam,Breakdown,2026-11-06 22:41:00,2026-11-06 23:21:00,40
+673,308,15,Minor stops (aggregated),Minor stop,2026-11-06 23:36:00,2026-11-06 23:49:00,13
+674,308,3,Scheduled CIP,Planned,2026-11-07 00:17:00,2026-11-07 01:10:00,53
+675,309,15,Minor stops (aggregated),Minor stop,2026-11-07 07:01:00,2026-11-07 07:17:00,16
+676,309,12,Seamer jam,Breakdown,2026-11-07 07:26:00,2026-11-07 08:09:00,43
+677,309,3,Scheduled CIP,Planned,2026-11-07 08:28:00,2026-11-07 09:39:00,71
+678,309,5,Can/lid shortage,Material,2026-11-07 10:12:00,2026-11-07 10:46:00,34
+679,310,15,Minor stops (aggregated),Minor stop,2026-11-08 01:25:00,2026-11-08 01:30:00,5
+680,311,15,Minor stops (aggregated),Minor stop,2026-11-08 08:12:00,2026-11-08 08:18:00,6
+681,311,12,Seamer jam,Breakdown,2026-11-08 08:19:00,2026-11-08 09:35:00,76
+682,312,15,Minor stops (aggregated),Minor stop,2026-11-09 16:23:00,2026-11-09 16:29:00,6
+683,312,4,CO2 shortage,Upstream,2026-11-09 17:18:00,2026-11-09 17:40:00,22
+684,313,11,Product changeover,Changeover,2026-11-10 06:53:00,2026-11-10 07:28:00,35
+685,313,15,Minor stops (aggregated),Minor stop,2026-11-10 08:08:00,2026-11-10 08:28:00,20
+686,313,11,Planned PM,Planned,2026-11-10 08:43:00,2026-11-10 09:46:00,63
+687,313,14,Sleever fault,Breakdown,2026-11-10 10:09:00,2026-11-10 10:36:00,27
+688,314,5,Can/lid shortage,Material,2026-11-10 14:15:00,2026-11-10 14:56:00,41
+689,314,11,Product changeover,Changeover,2026-11-10 15:09:00,2026-11-10 15:46:00,37
+690,314,11,Format changeover,Changeover,2026-11-10 16:18:00,2026-11-10 17:22:00,64
+691,314,15,Minor stops (aggregated),Minor stop,2026-11-10 17:22:00,2026-11-10 17:32:00,10
+692,314,2,BBT not ready / QA hold,Upstream,2026-11-10 18:10:00,2026-11-10 18:54:00,44
+693,315,15,Minor stops (aggregated),Minor stop,2026-11-10 22:30:00,2026-11-10 22:42:00,12
+694,316,12,Seamer jam,Breakdown,2026-11-11 08:11:00,2026-11-11 08:43:00,32
+695,317,11,Product changeover,Changeover,2026-11-11 14:47:00,2026-11-11 15:26:00,39
+696,317,11,Format changeover,Changeover,2026-11-11 16:34:00,2026-11-11 17:49:00,75
+697,317,15,Minor stops (aggregated),Minor stop,2026-11-11 18:53:00,2026-11-11 19:13:00,20
+698,318,2,BBT not ready / QA hold,Upstream,2026-11-11 22:57:00,2026-11-11 23:39:00,42
+699,318,15,Minor stops (aggregated),Minor stop,2026-11-12 00:42:00,2026-11-12 00:49:00,7
+700,319,15,Minor stops (aggregated),Minor stop,2026-11-12 06:40:00,2026-11-12 06:46:00,6
+701,319,14,Sleever fault,Breakdown,2026-11-12 07:32:00,2026-11-12 08:30:00,58
+702,320,11,Format changeover,Changeover,2026-11-12 14:46:00,2026-11-12 16:05:00,79
+703,320,12,Seamer jam,Breakdown,2026-11-12 16:54:00,2026-11-12 18:05:00,71
+704,320,12,Seamer jam,Breakdown,2026-11-12 18:07:00,2026-11-12 18:34:00,27
+705,320,11,Product changeover,Changeover,2026-11-12 19:11:00,2026-11-12 19:43:00,32
+706,321,15,Minor stops (aggregated),Minor stop,2026-11-13 06:28:00,2026-11-13 06:36:00,8
+707,321,13,Depalletizer fault,Breakdown,2026-11-13 07:15:00,2026-11-13 08:08:00,53
+708,321,12,Seamer jam,Breakdown,2026-11-13 08:35:00,2026-11-13 09:52:00,77
+709,322,11,Product changeover,Changeover,2026-11-13 15:02:00,2026-11-13 15:33:00,31
+710,322,11,Format changeover,Changeover,2026-11-13 16:11:00,2026-11-13 17:16:00,65
+711,322,12,Seamer jam,Breakdown,2026-11-13 18:37:00,2026-11-13 19:31:00,54
+712,323,14,Sleever fault,Breakdown,2026-11-13 23:47:00,2026-11-14 00:15:00,28
+713,323,11,Product changeover,Changeover,2026-11-14 00:30:00,2026-11-14 01:13:00,43
+714,324,15,Minor stops (aggregated),Minor stop,2026-11-16 07:04:00,2026-11-16 07:15:00,11
+715,324,11,Format changeover,Changeover,2026-11-16 08:28:00,2026-11-16 09:31:00,63
+716,324,11,Product changeover,Changeover,2026-11-16 10:06:00,2026-11-16 10:52:00,46
+717,325,1,Centrifuge throughput limit,Upstream,2026-11-17 14:45:00,2026-11-17 15:28:00,43
+718,325,15,Minor stops (aggregated),Minor stop,2026-11-17 16:57:00,2026-11-17 17:10:00,13
+719,326,12,Seamer jam,Breakdown,2026-11-17 22:52:00,2026-11-17 23:22:00,30
+720,326,15,Minor stops (aggregated),Minor stop,2026-11-17 23:32:00,2026-11-17 23:41:00,9
+721,327,12,Seamer jam,Breakdown,2026-11-18 06:32:00,2026-11-18 07:26:00,54
+722,327,11,Product changeover,Changeover,2026-11-18 07:55:00,2026-11-18 08:44:00,49
+723,327,11,Format changeover,Changeover,2026-11-18 09:11:00,2026-11-18 10:34:00,83
+724,328,15,Minor stops (aggregated),Minor stop,2026-11-18 15:47:00,2026-11-18 16:05:00,18
+725,328,11,Planned PM,Planned,2026-11-18 17:02:00,2026-11-18 18:23:00,81
+726,329,12,Seamer jam,Breakdown,2026-11-18 23:01:00,2026-11-18 23:40:00,39
+727,329,15,Minor stops (aggregated),Minor stop,2026-11-19 00:33:00,2026-11-19 00:50:00,17
+728,329,13,Depalletizer fault,Breakdown,2026-11-19 01:17:00,2026-11-19 02:22:00,65
+729,331,17,Minor stops (aggregated),Minor stop,2026-08-23 06:15:00,2026-08-23 06:24:00,9
+730,332,17,Minor stops (aggregated),Minor stop,2026-08-24 08:51:00,2026-08-24 09:08:00,17
+731,333,17,Minor stops (aggregated),Minor stop,2026-08-25 06:14:00,2026-08-25 06:20:00,6
+732,333,17,Format changeover,Changeover,2026-08-25 06:29:00,2026-08-25 07:38:00,69
+733,333,3,Scheduled CIP,Planned,2026-08-25 08:05:00,2026-08-25 09:11:00,66
+734,333,1,Centrifuge fault,Breakdown,2026-08-25 09:18:00,2026-08-25 09:56:00,38
+735,333,17,Product changeover,Changeover,2026-08-25 10:05:00,2026-08-25 10:46:00,41
+736,333,1,Centrifuge throughput limit,Upstream,2026-08-25 10:53:00,2026-08-25 11:30:00,37
+737,334,16,Keg conveyor fault,Breakdown,2026-08-26 07:40:00,2026-08-26 08:21:00,41
+738,334,2,BBT not ready / QA hold,Upstream,2026-08-26 10:01:00,2026-08-26 10:41:00,40
+739,335,17,Product changeover,Changeover,2026-08-27 08:17:00,2026-08-27 08:52:00,35
+740,335,17,Minor stops (aggregated),Minor stop,2026-08-27 10:11:00,2026-08-27 10:26:00,15
+741,336,17,Format changeover,Changeover,2026-08-27 14:43:00,2026-08-27 16:02:00,79
+742,336,17,Product changeover,Changeover,2026-08-27 16:03:00,2026-08-27 16:47:00,44
+743,336,17,Minor stops (aggregated),Minor stop,2026-08-27 16:48:00,2026-08-27 17:00:00,12
+744,336,3,Scheduled CIP,Planned,2026-08-27 17:07:00,2026-08-27 18:04:00,57
+745,338,17,Minor stops (aggregated),Minor stop,2026-08-28 08:31:00,2026-08-28 08:47:00,16
+746,339,17,Keg filler seal fault,Breakdown,2026-08-29 06:54:00,2026-08-29 07:22:00,28
+747,339,17,Product changeover,Changeover,2026-08-29 08:25:00,2026-08-29 08:59:00,34
+748,339,2,BBT not ready / QA hold,Upstream,2026-08-29 09:39:00,2026-08-29 10:57:00,78
+749,339,17,Minor stops (aggregated),Minor stop,2026-08-29 11:57:00,2026-08-29 12:11:00,14
+750,340,17,Minor stops (aggregated),Minor stop,2026-08-29 14:46:00,2026-08-29 15:05:00,19
+751,340,17,Planned PM,Planned,2026-08-29 16:37:00,2026-08-29 18:19:00,102
+752,342,17,Product changeover,Changeover,2026-08-31 07:27:00,2026-08-31 07:57:00,30
+753,342,17,Minor stops (aggregated),Minor stop,2026-08-31 08:36:00,2026-08-31 08:47:00,11
+754,344,1,Centrifuge throughput limit,Upstream,2026-09-01 14:02:00,2026-09-01 14:51:00,49
+755,344,17,Product changeover,Changeover,2026-09-01 15:31:00,2026-09-01 16:02:00,31
+756,345,17,Minor stops (aggregated),Minor stop,2026-09-02 16:07:00,2026-09-02 16:18:00,11
+757,346,17,Minor stops (aggregated),Minor stop,2026-09-03 15:23:00,2026-09-03 15:31:00,8
+758,346,17,Product changeover,Changeover,2026-09-03 16:32:00,2026-09-03 17:14:00,42
+759,346,17,Format changeover,Changeover,2026-09-03 17:42:00,2026-09-03 18:57:00,75
+760,348,17,Planned PM,Planned,2026-09-04 15:51:00,2026-09-04 17:32:00,101
+761,348,5,Keg shortage,Material,2026-09-04 18:18:00,2026-09-04 19:01:00,43
+762,349,17,Minor stops (aggregated),Minor stop,2026-09-04 22:04:00,2026-09-04 22:20:00,16
+763,349,17,Product changeover,Changeover,2026-09-04 22:41:00,2026-09-04 23:20:00,39
+764,349,1,Centrifuge throughput limit,Upstream,2026-09-05 00:18:00,2026-09-05 01:02:00,44
+765,349,17,Format changeover,Changeover,2026-09-05 01:12:00,2026-09-05 02:37:00,85
+766,350,17,Format changeover,Changeover,2026-09-08 07:05:00,2026-09-08 08:33:00,88
+767,350,17,Product changeover,Changeover,2026-09-08 09:35:00,2026-09-08 10:17:00,42
+768,352,17,Keg filler seal fault,Breakdown,2026-09-09 14:35:00,2026-09-09 15:24:00,49
+769,352,17,Format changeover,Changeover,2026-09-09 15:46:00,2026-09-09 17:14:00,88
+770,352,17,Minor stops (aggregated),Minor stop,2026-09-09 17:34:00,2026-09-09 17:54:00,20
+771,352,17,Product changeover,Changeover,2026-09-09 17:56:00,2026-09-09 18:45:00,49
+772,352,2,BBT not ready / QA hold,Upstream,2026-09-09 18:46:00,2026-09-09 19:49:00,63
+773,353,17,Minor stops (aggregated),Minor stop,2026-09-09 23:17:00,2026-09-09 23:36:00,19
+774,354,17,Format changeover,Changeover,2026-09-10 07:24:00,2026-09-10 08:43:00,79
+775,354,17,Minor stops (aggregated),Minor stop,2026-09-10 09:29:00,2026-09-10 09:48:00,19
+776,354,17,Product changeover,Changeover,2026-09-10 10:13:00,2026-09-10 10:45:00,32
+777,355,17,Minor stops (aggregated),Minor stop,2026-09-10 16:01:00,2026-09-10 16:08:00,7
+778,357,16,Keg washer fault,Breakdown,2026-09-11 14:39:00,2026-09-11 15:17:00,38
+779,357,17,Product changeover,Changeover,2026-09-11 15:20:00,2026-09-11 15:52:00,32
+780,357,5,Keg shortage,Material,2026-09-11 16:40:00,2026-09-11 16:59:00,19
+781,357,17,Format changeover,Changeover,2026-09-11 17:16:00,2026-09-11 18:41:00,85
+782,359,17,Minor stops (aggregated),Minor stop,2026-09-14 09:46:00,2026-09-14 10:06:00,20
+783,360,17,Format changeover,Changeover,2026-09-14 14:48:00,2026-09-14 15:48:00,60
+784,360,17,Minor stops (aggregated),Minor stop,2026-09-14 16:32:00,2026-09-14 16:42:00,10
+785,360,17,Product changeover,Changeover,2026-09-14 18:08:00,2026-09-14 18:42:00,34
+786,361,17,Minor stops (aggregated),Minor stop,2026-09-15 01:03:00,2026-09-15 01:14:00,11
+787,362,16,Keg washer fault,Breakdown,2026-09-15 06:54:00,2026-09-15 07:22:00,28
+788,362,17,Planned PM,Planned,2026-09-15 07:55:00,2026-09-15 09:21:00,86
+789,362,17,Minor stops (aggregated),Minor stop,2026-09-15 10:25:00,2026-09-15 10:35:00,10
+790,363,17,Product changeover,Changeover,2026-09-15 14:41:00,2026-09-15 15:12:00,31
+791,363,3,Scheduled CIP,Planned,2026-09-15 16:24:00,2026-09-15 17:28:00,64
+792,363,17,Format changeover,Changeover,2026-09-15 18:40:00,2026-09-15 20:07:00,87
+793,364,3,Scheduled CIP,Planned,2026-09-16 07:52:00,2026-09-16 08:58:00,66
+794,364,17,Minor stops (aggregated),Minor stop,2026-09-16 11:03:00,2026-09-16 11:20:00,17
+795,365,17,Format changeover,Changeover,2026-09-16 16:00:00,2026-09-16 17:26:00,86
+796,365,17,Product changeover,Changeover,2026-09-16 17:54:00,2026-09-16 18:25:00,31
+797,366,17,Minor stops (aggregated),Minor stop,2026-09-17 06:10:00,2026-09-17 06:25:00,15
+798,367,17,Minor stops (aggregated),Minor stop,2026-09-18 06:45:00,2026-09-18 07:00:00,15
+799,368,17,Format changeover,Changeover,2026-09-18 14:49:00,2026-09-18 16:08:00,79
+800,368,17,Product changeover,Changeover,2026-09-18 16:50:00,2026-09-18 17:31:00,41
+801,369,16,Keg washer fault,Breakdown,2026-09-18 23:59:00,2026-09-19 00:25:00,26
+802,369,17,Minor stops (aggregated),Minor stop,2026-09-19 02:18:00,2026-09-19 02:23:00,5
+803,370,17,Product changeover,Changeover,2026-09-20 14:13:00,2026-09-20 14:52:00,39
+804,370,17,Format changeover,Changeover,2026-09-20 16:37:00,2026-09-20 17:44:00,67
+805,371,17,Keg filler seal fault,Breakdown,2026-09-21 08:19:00,2026-09-21 08:41:00,22
+806,371,17,Product changeover,Changeover,2026-09-21 10:17:00,2026-09-21 10:50:00,33
+807,372,17,Minor stops (aggregated),Minor stop,2026-09-21 17:08:00,2026-09-21 17:24:00,16
+808,373,17,Minor stops (aggregated),Minor stop,2026-09-22 07:36:00,2026-09-22 07:48:00,12
+809,374,17,Product changeover,Changeover,2026-09-22 15:35:00,2026-09-22 16:10:00,35
+810,375,16,Keg washer fault,Breakdown,2026-09-23 00:12:00,2026-09-23 01:01:00,49
+811,375,17,Minor stops (aggregated),Minor stop,2026-09-23 02:54:00,2026-09-23 03:02:00,8
+812,376,17,Format changeover,Changeover,2026-09-23 07:08:00,2026-09-23 08:25:00,77
+813,376,2,BBT not ready / QA hold,Upstream,2026-09-23 08:30:00,2026-09-23 09:46:00,76
+814,376,17,Product changeover,Changeover,2026-09-23 10:43:00,2026-09-23 11:30:00,47
+815,377,16,Keg washer fault,Breakdown,2026-09-23 16:13:00,2026-09-23 16:44:00,31
+816,379,17,Keg filler seal fault,Breakdown,2026-09-24 15:51:00,2026-09-24 16:13:00,22
+817,379,17,Minor stops (aggregated),Minor stop,2026-09-24 16:40:00,2026-09-24 16:55:00,15
+818,380,17,Format changeover,Changeover,2026-09-25 14:06:00,2026-09-25 15:12:00,66
+819,380,3,Scheduled CIP,Planned,2026-09-25 15:40:00,2026-09-25 16:52:00,72
+820,380,17,Product changeover,Changeover,2026-09-25 17:08:00,2026-09-25 17:48:00,40
+821,381,17,Minor stops (aggregated),Minor stop,2026-09-27 15:50:00,2026-09-27 16:06:00,16
+822,382,3,Scheduled CIP,Planned,2026-09-28 08:53:00,2026-09-28 10:06:00,73
+823,383,17,Minor stops (aggregated),Minor stop,2026-09-28 15:30:00,2026-09-28 15:46:00,16
+824,383,17,Product changeover,Changeover,2026-09-28 16:42:00,2026-09-28 17:15:00,33
+825,384,17,Minor stops (aggregated),Minor stop,2026-09-29 08:03:00,2026-09-29 08:13:00,10
+826,384,2,BBT not ready / QA hold,Upstream,2026-09-29 08:41:00,2026-09-29 09:46:00,65
+827,385,17,Minor stops (aggregated),Minor stop,2026-09-29 14:51:00,2026-09-29 15:06:00,15
+828,385,5,Keg shortage,Material,2026-09-29 15:17:00,2026-09-29 15:36:00,19
+829,386,17,Minor stops (aggregated),Minor stop,2026-09-30 08:20:00,2026-09-30 08:30:00,10
+830,387,17,Minor stops (aggregated),Minor stop,2026-10-01 07:40:00,2026-10-01 07:57:00,17
+831,387,17,Keg filler seal fault,Breakdown,2026-10-01 09:54:00,2026-10-01 10:53:00,59
+832,388,3,Scheduled CIP,Planned,2026-10-01 14:45:00,2026-10-01 15:56:00,71
+833,388,17,Minor stops (aggregated),Minor stop,2026-10-01 16:08:00,2026-10-01 16:15:00,7
+834,388,17,Product changeover,Changeover,2026-10-01 17:16:00,2026-10-01 17:52:00,36
+835,388,17,Format changeover,Changeover,2026-10-01 18:28:00,2026-10-01 19:28:00,60
+836,389,17,Minor stops (aggregated),Minor stop,2026-10-02 06:21:00,2026-10-02 06:34:00,13
+837,389,3,Scheduled CIP,Planned,2026-10-02 07:02:00,2026-10-02 08:06:00,64
+838,389,17,Planned PM,Planned,2026-10-02 08:46:00,2026-10-02 10:14:00,88
+839,391,17,Product changeover,Changeover,2026-10-05 07:14:00,2026-10-05 07:55:00,41
+840,391,17,Minor stops (aggregated),Minor stop,2026-10-05 08:00:00,2026-10-05 08:07:00,7
+841,392,17,Minor stops (aggregated),Minor stop,2026-10-06 06:40:00,2026-10-06 06:54:00,14
+842,392,17,Product changeover,Changeover,2026-10-06 07:19:00,2026-10-06 08:02:00,43
+843,393,16,Keg washer fault,Breakdown,2026-10-07 08:02:00,2026-10-07 08:36:00,34
+844,393,3,Scheduled CIP,Planned,2026-10-07 10:09:00,2026-10-07 11:12:00,63
+845,394,17,Format changeover,Changeover,2026-10-07 15:17:00,2026-10-07 16:22:00,65
+846,394,17,Minor stops (aggregated),Minor stop,2026-10-07 16:27:00,2026-10-07 16:40:00,13
+847,394,17,Product changeover,Changeover,2026-10-07 16:57:00,2026-10-07 17:46:00,49
+848,395,17,Minor stops (aggregated),Minor stop,2026-10-08 06:22:00,2026-10-08 06:35:00,13
+849,395,1,Centrifuge throughput limit,Upstream,2026-10-08 08:18:00,2026-10-08 08:45:00,27
+850,398,17,Minor stops (aggregated),Minor stop,2026-10-09 15:01:00,2026-10-09 15:16:00,15
+851,399,16,Keg washer fault,Breakdown,2026-10-10 15:51:00,2026-10-10 16:39:00,48
+852,399,17,Minor stops (aggregated),Minor stop,2026-10-10 18:51:00,2026-10-10 19:07:00,16
+853,400,17,Product changeover,Changeover,2026-10-10 22:56:00,2026-10-10 23:41:00,45
+854,400,17,Minor stops (aggregated),Minor stop,2026-10-11 00:56:00,2026-10-11 01:05:00,9
+855,400,17,Format changeover,Changeover,2026-10-11 02:17:00,2026-10-11 03:27:00,70
+856,401,17,Format changeover,Changeover,2026-10-12 06:05:00,2026-10-12 07:32:00,87
+857,401,17,Minor stops (aggregated),Minor stop,2026-10-12 07:53:00,2026-10-12 08:10:00,17
+858,401,17,Product changeover,Changeover,2026-10-12 08:17:00,2026-10-12 09:05:00,48
+859,401,17,Planned PM,Planned,2026-10-12 09:31:00,2026-10-12 10:40:00,69
+860,401,16,Keg washer fault,Breakdown,2026-10-12 10:49:00,2026-10-12 11:18:00,29
+861,402,17,Minor stops (aggregated),Minor stop,2026-10-12 15:42:00,2026-10-12 15:54:00,12
+862,403,17,Product changeover,Changeover,2026-10-13 06:54:00,2026-10-13 07:26:00,32
+863,403,17,Minor stops (aggregated),Minor stop,2026-10-13 08:35:00,2026-10-13 08:46:00,11
+864,403,17,Format changeover,Changeover,2026-10-13 10:10:00,2026-10-13 11:27:00,77
+865,404,17,Planned PM,Planned,2026-10-13 14:46:00,2026-10-13 16:10:00,84
+866,404,17,Keg filler seal fault,Breakdown,2026-10-13 17:01:00,2026-10-13 17:39:00,38
+867,405,17,Minor stops (aggregated),Minor stop,2026-10-14 06:22:00,2026-10-14 06:38:00,16
+868,405,2,BBT not ready / QA hold,Upstream,2026-10-14 07:03:00,2026-10-14 08:22:00,79
+869,406,1,Centrifuge throughput limit,Upstream,2026-10-14 15:53:00,2026-10-14 16:41:00,48
+870,407,17,Minor stops (aggregated),Minor stop,2026-10-15 07:02:00,2026-10-15 07:13:00,11
+871,407,16,Keg washer fault,Breakdown,2026-10-15 09:28:00,2026-10-15 09:58:00,30
+872,408,17,Minor stops (aggregated),Minor stop,2026-10-15 15:14:00,2026-10-15 15:23:00,9
+873,409,17,Format changeover,Changeover,2026-10-15 23:03:00,2026-10-16 00:22:00,79
+874,409,17,Product changeover,Changeover,2026-10-16 01:01:00,2026-10-16 01:36:00,35
+875,409,17,Minor stops (aggregated),Minor stop,2026-10-16 02:06:00,2026-10-16 02:20:00,14
+876,409,5,Keg shortage,Material,2026-10-16 03:17:00,2026-10-16 03:54:00,37
+877,410,17,Minor stops (aggregated),Minor stop,2026-10-16 14:26:00,2026-10-16 14:42:00,16
+878,411,17,Minor stops (aggregated),Minor stop,2026-10-17 09:13:00,2026-10-17 09:30:00,17
+879,413,3,Scheduled CIP,Planned,2026-10-19 14:37:00,2026-10-19 15:49:00,72
+880,413,1,Centrifuge fault,Breakdown,2026-10-19 16:51:00,2026-10-19 17:43:00,52
+881,413,17,Product changeover,Changeover,2026-10-19 18:52:00,2026-10-19 19:24:00,32
+882,414,17,Keg filler seal fault,Breakdown,2026-10-20 07:04:00,2026-10-20 07:41:00,37
+883,414,2,BBT not ready / QA hold,Upstream,2026-10-20 07:41:00,2026-10-20 08:26:00,45
+884,415,17,Minor stops (aggregated),Minor stop,2026-10-20 15:36:00,2026-10-20 15:47:00,11
+885,416,17,Product changeover,Changeover,2026-10-21 06:19:00,2026-10-21 07:05:00,46
+886,416,17,Keg filler seal fault,Breakdown,2026-10-21 07:29:00,2026-10-21 07:50:00,21
+887,416,17,Format changeover,Changeover,2026-10-21 08:04:00,2026-10-21 09:17:00,73
+888,416,17,Minor stops (aggregated),Minor stop,2026-10-21 10:20:00,2026-10-21 10:26:00,6
+889,417,17,Planned PM,Planned,2026-10-21 14:08:00,2026-10-21 15:40:00,92
+890,417,17,Minor stops (aggregated),Minor stop,2026-10-21 16:08:00,2026-10-21 16:13:00,5
+891,418,17,Product changeover,Changeover,2026-10-21 22:53:00,2026-10-21 23:36:00,43
+892,418,17,Format changeover,Changeover,2026-10-21 23:37:00,2026-10-22 00:50:00,73
+893,418,17,Minor stops (aggregated),Minor stop,2026-10-22 01:18:00,2026-10-22 01:36:00,18
+894,420,3,Scheduled CIP,Planned,2026-10-23 07:26:00,2026-10-23 08:24:00,58
+895,420,17,Minor stops (aggregated),Minor stop,2026-10-23 08:56:00,2026-10-23 09:12:00,16
+896,420,17,Product changeover,Changeover,2026-10-23 09:54:00,2026-10-23 10:43:00,49
+897,421,17,Keg filler seal fault,Breakdown,2026-10-24 22:35:00,2026-10-24 22:53:00,18
+898,421,16,Keg washer fault,Breakdown,2026-10-25 01:09:00,2026-10-25 01:58:00,49
+899,422,1,Centrifuge throughput limit,Upstream,2026-10-25 14:52:00,2026-10-25 15:41:00,49
+900,422,17,Minor stops (aggregated),Minor stop,2026-10-25 16:44:00,2026-10-25 16:59:00,15
+901,422,17,Product changeover,Changeover,2026-10-25 17:00:00,2026-10-25 17:31:00,31
+902,423,5,Keg shortage,Material,2026-10-26 08:34:00,2026-10-26 08:53:00,19
+903,424,17,Minor stops (aggregated),Minor stop,2026-10-26 14:01:00,2026-10-26 14:11:00,10
+904,425,17,Minor stops (aggregated),Minor stop,2026-10-27 14:02:00,2026-10-27 14:20:00,18
+905,426,16,Keg washer fault,Breakdown,2026-10-28 06:06:00,2026-10-28 06:30:00,24
+906,426,17,Minor stops (aggregated),Minor stop,2026-10-28 07:32:00,2026-10-28 07:46:00,14
+907,426,16,Keg washer fault,Breakdown,2026-10-28 08:27:00,2026-10-28 08:46:00,19
+908,427,17,Minor stops (aggregated),Minor stop,2026-10-28 14:24:00,2026-10-28 14:32:00,8
+909,427,17,Product changeover,Changeover,2026-10-28 16:12:00,2026-10-28 16:58:00,46
+910,428,2,BBT not ready / QA hold,Upstream,2026-10-29 06:21:00,2026-10-29 07:47:00,86
+911,428,17,Minor stops (aggregated),Minor stop,2026-10-29 07:58:00,2026-10-29 08:14:00,16
+912,428,16,Keg conveyor fault,Breakdown,2026-10-29 08:14:00,2026-10-29 08:55:00,41
+913,429,17,Minor stops (aggregated),Minor stop,2026-10-29 15:32:00,2026-10-29 15:44:00,12
+914,429,17,Product changeover,Changeover,2026-10-29 16:59:00,2026-10-29 17:37:00,38
+915,430,17,Minor stops (aggregated),Minor stop,2026-10-30 08:47:00,2026-10-30 09:05:00,18
+916,432,17,Product changeover,Changeover,2026-10-31 07:57:00,2026-10-31 08:34:00,37
+917,432,17,Minor stops (aggregated),Minor stop,2026-10-31 08:43:00,2026-10-31 08:54:00,11
+918,433,17,Product changeover,Changeover,2026-10-31 15:48:00,2026-10-31 16:35:00,47
+919,433,17,Format changeover,Changeover,2026-10-31 17:28:00,2026-10-31 18:38:00,70
+920,434,3,Scheduled CIP,Planned,2026-11-02 08:49:00,2026-11-02 09:42:00,53
+921,435,17,Minor stops (aggregated),Minor stop,2026-11-02 14:39:00,2026-11-02 14:48:00,9
+922,435,17,Product changeover,Changeover,2026-11-02 15:39:00,2026-11-02 16:28:00,49
+923,435,17,Format changeover,Changeover,2026-11-02 17:22:00,2026-11-02 18:38:00,76
+924,435,16,Keg washer fault,Breakdown,2026-11-02 19:19:00,2026-11-02 19:41:00,22
+925,436,17,Minor stops (aggregated),Minor stop,2026-11-02 23:06:00,2026-11-02 23:22:00,16
+926,437,17,Product changeover,Changeover,2026-11-03 07:10:00,2026-11-03 07:45:00,35
+927,437,3,Scheduled CIP,Planned,2026-11-03 08:30:00,2026-11-03 09:30:00,60
+928,438,17,Minor stops (aggregated),Minor stop,2026-11-04 09:03:00,2026-11-04 09:13:00,10
+929,439,17,Minor stops (aggregated),Minor stop,2026-11-04 17:29:00,2026-11-04 17:46:00,17
+930,440,17,Format changeover,Changeover,2026-11-05 06:48:00,2026-11-05 08:04:00,76
+931,440,17,Product changeover,Changeover,2026-11-05 08:22:00,2026-11-05 09:06:00,44
+932,440,2,BBT not ready / QA hold,Upstream,2026-11-05 09:41:00,2026-11-05 10:22:00,41
+933,441,17,Keg filler seal fault,Breakdown,2026-11-05 15:13:00,2026-11-05 16:11:00,58
+934,441,1,Centrifuge throughput limit,Upstream,2026-11-05 17:53:00,2026-11-05 18:14:00,21
+935,442,2,BBT not ready / QA hold,Upstream,2026-11-06 06:50:00,2026-11-06 08:05:00,75
+936,443,17,Minor stops (aggregated),Minor stop,2026-11-06 15:29:00,2026-11-06 15:42:00,13
+937,443,17,Format changeover,Changeover,2026-11-06 16:07:00,2026-11-06 17:08:00,61
+938,443,17,Product changeover,Changeover,2026-11-06 17:30:00,2026-11-06 18:02:00,32
+939,444,17,Product changeover,Changeover,2026-11-09 06:42:00,2026-11-09 07:15:00,33
+940,444,17,Minor stops (aggregated),Minor stop,2026-11-09 09:28:00,2026-11-09 09:36:00,8
+941,445,17,Minor stops (aggregated),Minor stop,2026-11-09 17:39:00,2026-11-09 17:52:00,13
+942,446,17,Product changeover,Changeover,2026-11-10 14:18:00,2026-11-10 14:56:00,38
+943,446,17,Planned PM,Planned,2026-11-10 15:22:00,2026-11-10 16:37:00,75
+944,446,17,Minor stops (aggregated),Minor stop,2026-11-10 16:39:00,2026-11-10 16:50:00,11
+945,446,17,Format changeover,Changeover,2026-11-10 17:17:00,2026-11-10 18:28:00,71
+946,447,17,Keg filler seal fault,Breakdown,2026-11-10 23:30:00,2026-11-11 00:06:00,36
+947,447,16,Keg washer fault,Breakdown,2026-11-11 00:16:00,2026-11-11 00:53:00,37
+948,447,17,Minor stops (aggregated),Minor stop,2026-11-11 00:54:00,2026-11-11 01:02:00,8
+949,448,17,Product changeover,Changeover,2026-11-11 07:03:00,2026-11-11 07:49:00,46
+950,448,17,Keg filler seal fault,Breakdown,2026-11-11 08:48:00,2026-11-11 09:07:00,19
+951,448,17,Format changeover,Changeover,2026-11-11 09:22:00,2026-11-11 10:28:00,66
+952,449,17,Minor stops (aggregated),Minor stop,2026-11-11 15:16:00,2026-11-11 15:31:00,15
+953,449,17,Product changeover,Changeover,2026-11-11 17:10:00,2026-11-11 17:57:00,47
+954,450,17,Minor stops (aggregated),Minor stop,2026-11-12 16:13:00,2026-11-12 16:21:00,8
+955,451,16,Keg conveyor fault,Breakdown,2026-11-13 09:02:00,2026-11-13 09:58:00,56
+956,452,17,Format changeover,Changeover,2026-11-13 22:17:00,2026-11-13 23:45:00,88
+957,452,17,Minor stops (aggregated),Minor stop,2026-11-14 00:26:00,2026-11-14 00:31:00,5
+958,452,17,Product changeover,Changeover,2026-11-14 01:38:00,2026-11-14 02:08:00,30
+959,453,17,Product changeover,Changeover,2026-11-16 06:59:00,2026-11-16 07:40:00,41
+960,453,17,Format changeover,Changeover,2026-11-16 08:46:00,2026-11-16 09:53:00,67
+961,453,2,BBT not ready / QA hold,Upstream,2026-11-16 10:27:00,2026-11-16 11:42:00,75
+962,455,17,Product changeover,Changeover,2026-11-17 06:14:00,2026-11-17 07:04:00,50
+963,456,17,Product changeover,Changeover,2026-11-17 15:03:00,2026-11-17 15:44:00,41
+964,456,3,Scheduled CIP,Planned,2026-11-17 17:17:00,2026-11-17 18:19:00,62
+965,457,17,Product changeover,Changeover,2026-11-18 14:41:00,2026-11-18 15:13:00,32
+966,457,5,Keg shortage,Material,2026-11-18 15:14:00,2026-11-18 15:41:00,27
+967,457,17,Format changeover,Changeover,2026-11-18 16:01:00,2026-11-18 17:02:00,61
