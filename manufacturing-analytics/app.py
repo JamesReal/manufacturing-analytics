@@ -88,7 +88,23 @@ def findings(r, e):
 
 
 def banner(q, who):
-    st.markdown(f"<div style='background:#fff;border-left:4px solid {NAVY};padding:10px 14px;border-radius:4px;margin-bottom:12px'><b>Question this page answers:</b> {q}<br><span style='color:#6b7686'>Audience: {who}</span></div>", unsafe_allow_html=True)
+    # Use Streamlit theme variables so the callout stays readable in both light and dark mode.
+    st.markdown(
+        f"""
+        <div style="
+            background: var(--secondary-background-color);
+            color: var(--text-color);
+            border-left: 4px solid {NAVY};
+            padding: 10px 14px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        ">
+            <b>Question this page answers:</b> {q}<br>
+            <span style="color: var(--text-color); opacity: 0.75;">Audience: {who}</span>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 def actions(r, e, o):
     """Turns the data into a prioritised action list with an estimated recoverable volume (hL) for each action."""
@@ -141,7 +157,25 @@ if page == "Executive Summary":
     acts = actions(cur, ecur, ocur); gap = K["plan"] - K["hl"]
     ok_att, ok_oee = K["att"] >= ATT_T, K["oee"] >= OEE_T
     v, vc = ("ON TRACK", GREEN) if ok_att and ok_oee else ("AT RISK", AMBER) if K["att"] >= ATT_T * .9 else ("UNDERPERFORMING", RED)
-    st.markdown(f"<div style='background:#fff;border:1px solid #e1e6ed;border-left:8px solid {vc};padding:16px 20px;border-radius:6px'><span style='font-size:13px;color:#6b7686'>VERDICT</span><br><span style='font-size:28px;font-weight:700;color:{vc}'>{v}</span><br>We packaged <b>{K['hl']:,.0f} hL</b>, which is <b>{K['att']:.1%}</b> of plan ({'short by' if gap > 0 else 'ahead by'} <b>{abs(gap):,.0f} hL</b>). OEE is <b>{K['oee']:.1%}</b> against a {OEE_T:.0%} target.</div>", unsafe_allow_html=True)
+    st.markdown(
+        f"""
+        <div style="
+            background: var(--secondary-background-color);
+            color: var(--text-color);
+            border: 1px solid var(--secondary-background-color);
+            border-left: 8px solid {vc};
+            padding: 16px 20px;
+            border-radius: 6px;
+        ">
+            <span style="font-size:13px; opacity:0.75;">VERDICT</span><br>
+            <span style="font-size:28px;font-weight:700;color:{vc}">{v}</span><br>
+            We packaged <b>{K['hl']:,.0f} hL</b>, which is <b>{K['att']:.1%}</b> of plan
+            ({'short by' if gap > 0 else 'ahead by'} <b>{abs(gap):,.0f} hL</b>).
+            OEE is <b>{K['oee']:.1%}</b> against a {OEE_T:.0%} target.
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
     st.subheader("The 30-second answer")
     av = (cur.ppt_min - cur.run_min).sum() / 60; pf = (cur.run_min - cur.total_hl / cur.ideal_hl_per_min).clip(lower=0).sum() / 60; ql = ((cur.total_hl - cur.good_hl) / cur.ideal_hl_per_min).sum() / 60
     big = max([("Availability (the line was stopped)", av), ("Performance (the line ran slowly)", pf), ("Quality (rejects and rework)", ql)], key=lambda z: z[1])
